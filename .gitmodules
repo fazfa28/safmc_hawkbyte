@@ -4,3 +4,9 @@
 [submodule "mavlink-router"]
 	path = mavlink-router
 	url = https://github.com/mavlink-router/mavlink-router.git
+[submodule "nooploop_ws/src/nlink_parser"]
+	path = nooploop_ws/src/nlink_parser
+	url = https://github.com/nooploop-dev/nlink_parser.git
+[submodule "nooploop_ws/src/serial"]
+	path = nooploop_ws/src/serial
+	url = https://github.com/wjwwood/serial.git
