@@ -1,0 +1,43 @@
+[100%] Built target fusion_node
+[100%] Built target ament_cmake_python_copy_uwb_compass_fusion
+running egg_info
+writing uwb_compass_fusion.egg-info/PKG-INFO
+writing dependency_links to uwb_compass_fusion.egg-info/dependency_links.txt
+writing top-level names to uwb_compass_fusion.egg-info/top_level.txt
+reading manifest file 'uwb_compass_fusion.egg-info/SOURCES.txt'
+writing manifest file 'uwb_compass_fusion.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_uwb_compass_fusion_egg
+-- Install configuration: ""
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/uwb_compass_fusion/fusion_node
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/pythonpath.sh
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/pythonpath.dsv
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info
+-- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/top_level.txt
+-- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/PKG-INFO
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/tfmini_node.py
+-- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/compass_node.py
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/__init__.py
+Listing '/home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion'...
+Compiling '/home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/compass_node.py'...
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/uwb_compass_fusion/tfmini_node.py
+-- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/uwb_compass_fusion/compass_node.py
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/launch
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/launch/sensors.launch.py
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/ament_index/resource_index/package_run_dependencies/uwb_compass_fusion
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/ament_index/resource_index/parent_prefix_path/uwb_compass_fusion
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/ament_prefix_path.sh
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/path.sh
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/path.dsv
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.bash
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.sh
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.zsh
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.dsv
+-- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/package.dsv
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/ament_index/resource_index/packages/uwb_compass_fusion
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/cmake/uwb_compass_fusionConfig.cmake
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/cmake/uwb_compass_fusionConfig-version.cmake
+-- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/package.xml

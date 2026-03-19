@@ -1,0 +1,23 @@
+{
+  "package_name": "nlink_parser_ros2_interfaces",
+  "non_idl_tuples": [
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackAnchorframe0.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackNode0.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackNode1.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackNode2.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe0.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe1.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe2.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe3.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackTag.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackTagframe0.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/TofsenseCascade.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/TofsenseFrame0.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackAoaNode0.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackAoaNodeframe0.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackNode5.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe5.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackNode6.msg",
+    "/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe6.msg"
+  ]
+}

@@ -1,0 +1,8 @@
+setup.py
+uwb_compass_fusion/__init__.py
+uwb_compass_fusion/compass_node.py
+uwb_compass_fusion/tfmini_node.py
+uwb_compass_fusion.egg-info/PKG-INFO
+uwb_compass_fusion.egg-info/SOURCES.txt
+uwb_compass_fusion.egg-info/dependency_links.txt
+uwb_compass_fusion.egg-info/top_level.txt

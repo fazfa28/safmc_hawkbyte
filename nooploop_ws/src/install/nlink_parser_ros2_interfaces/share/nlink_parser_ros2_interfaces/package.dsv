@@ -1,0 +1,6 @@
+source;share/nlink_parser_ros2_interfaces/hook/ros_package_path.dsv
+source;share/nlink_parser_ros2_interfaces/hook/ros_package_path.sh
+source;share/nlink_parser_ros2_interfaces/hook/pkg_config_path.dsv
+source;share/nlink_parser_ros2_interfaces/hook/pkg_config_path.sh
+source;share/nlink_parser_ros2_interfaces/hook/pkg_config_path_multiarch.dsv
+source;share/nlink_parser_ros2_interfaces/hook/pkg_config_path_multiarch.sh

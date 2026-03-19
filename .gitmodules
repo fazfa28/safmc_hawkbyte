@@ -1,0 +1,3 @@
+[submodule "ch343ser_linux"]
+	path = ch343ser_linux
+	url = https://github.com/WCHSoftGroup/ch343ser_linux.git

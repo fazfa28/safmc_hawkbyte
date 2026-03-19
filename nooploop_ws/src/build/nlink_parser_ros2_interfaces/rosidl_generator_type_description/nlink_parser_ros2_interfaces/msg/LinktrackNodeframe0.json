@@ -1,0 +1,86 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "nlink_parser_ros2_interfaces/msg/LinktrackNodeframe0",
+      "fields": [
+        {
+          "name": "role",
+          "type": {
+            "type_id": 3,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "id",
+          "type": {
+            "type_id": 3,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "nodes",
+          "type": {
+            "type_id": 145,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "nlink_parser_ros2_interfaces/msg/LinktrackNode0"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "nlink_parser_ros2_interfaces/msg/LinktrackNode0",
+        "fields": [
+          {
+            "name": "role",
+            "type": {
+              "type_id": 3,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "id",
+            "type": {
+              "type_id": 3,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "data",
+            "type": {
+              "type_id": 147,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "nlink_parser_ros2_interfaces/msg/LinktrackNodeframe0",
+      "hash_string": "RIHS01_44f45806eef638fb68506edc77c3153cfeccf7fbdf3826d34eb3eff48ede8e67"
+    },
+    {
+      "type_name": "nlink_parser_ros2_interfaces/msg/LinktrackNode0",
+      "hash_string": "RIHS01_3e045331d00ed55c701c7fe6f71a39c6dc5d6f78f47aa7bc2ef4ed22f0d0c5dd"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "package_name": "nlink_parser_ros2_interfaces",
+  "output_dir": "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_generator_type_description/nlink_parser_ros2_interfaces",
+  "idl_tuples": [
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackAnchorframe0.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackNode0.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackNode1.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackNode2.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe0.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe1.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe2.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe3.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackTag.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackTagframe0.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/TofsenseCascade.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/TofsenseFrame0.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackAoaNode0.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackAoaNodeframe0.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackNode5.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe5.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackNode6.idl",
+    "/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces/rosidl_adapter/nlink_parser_ros2_interfaces:msg/LinktrackNodeframe6.idl"
+  ],
+  "include_paths": [
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from nlink_parser/msg/LinktrackNodeframe6.msg
+// generated code does not contain a copyright notice
+
+#include "nlink_parser/msg/LinktrackNode6.idl"
+
+module nlink_parser {
+  module msg {
+    struct LinktrackNodeframe6 {
+      uint8 role;
+
+      uint32 id;
+
+      sequence<nlink_parser::msg::LinktrackNode6> nodes;
+    };
+  };
+};

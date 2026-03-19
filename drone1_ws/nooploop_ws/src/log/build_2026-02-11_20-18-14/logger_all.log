@@ -1,0 +1,207 @@
+[0.308s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.308s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffb45ec380>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb47ccb90>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb47ccb90>>)
+[0.412s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.412s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.412s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.412s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.412s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.412s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.412s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/safmc/nooploop_ws/src'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extension 'ignore'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extension 'ignore_ament_install'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extensions ['colcon_pkg']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extension 'colcon_pkg'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extensions ['colcon_meta']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extension 'colcon_meta'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extensions ['ros']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extension 'ros'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extensions ['cmake', 'python']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extension 'cmake'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extension 'python'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extensions ['python_setup_py']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2) by extension 'python_setup_py'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2) by extension 'ignore'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2) by extension 'ignore_ament_install'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2) by extensions ['colcon_pkg']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2) by extension 'colcon_pkg'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2) by extensions ['colcon_meta']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2) by extension 'colcon_meta'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2) by extensions ['ros']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2) by extension 'ros'
+[0.473s] DEBUG:colcon.colcon_core.package_identification:Package 'nlink_parser_ros2/nlink_parser_ros2' with type 'ros.ament_cmake' and name 'nlink_parser_ros2'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2_interfaces) by extension 'ignore'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2_interfaces) by extension 'ignore_ament_install'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2_interfaces) by extensions ['colcon_pkg']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2_interfaces) by extension 'colcon_pkg'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2_interfaces) by extensions ['colcon_meta']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2_interfaces) by extension 'colcon_meta'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2_interfaces) by extensions ['ros']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(nlink_parser_ros2/nlink_parser_ros2_interfaces) by extension 'ros'
+[0.475s] DEBUG:colcon.colcon_core.package_identification:Package 'nlink_parser_ros2/nlink_parser_ros2_interfaces' with type 'ros.catkin' and name 'nlink_parser_ros2_interfaces'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(serial) by extensions ['ignore', 'ignore_ament_install']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(serial) by extension 'ignore'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(serial) by extension 'ignore_ament_install'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(serial) by extensions ['colcon_pkg']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(serial) by extension 'colcon_pkg'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(serial) by extensions ['colcon_meta']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(serial) by extension 'colcon_meta'
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(serial) by extensions ['ros']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(serial) by extension 'ros'
+[0.476s] DEBUG:colcon.colcon_core.package_identification:Package 'serial' with type 'ros.ament_cmake' and name 'serial'
+[0.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.508s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.509s] DEBUG:colcon.colcon_core.verb:Building package 'nlink_parser_ros2_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces', 'merge_install': False, 'path': '/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_args' from command line to 'None'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_target' from command line to 'None'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_clean_cache' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_clean_first' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_force_configure' from command line to 'False'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'ament_cmake_args' from command line to 'None'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'catkin_cmake_args' from command line to 'None'
+[0.509s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.509s] DEBUG:colcon.colcon_core.verb:Building package 'serial' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/safmc/nooploop_ws/src/build/serial', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/safmc/nooploop_ws/src/install/serial', 'merge_install': False, 'path': '/home/safmc/nooploop_ws/src/serial', 'symlink_install': False, 'test_result_base': None}
+[0.510s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2' build argument 'cmake_args' from command line to 'None'
+[0.510s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2' build argument 'cmake_target' from command line to 'None'
+[0.510s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.510s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.510s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[0.510s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[0.510s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[0.510s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.510s] Level 5:colcon.colcon_core.verb:set package 'nlink_parser_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.510s] DEBUG:colcon.colcon_core.verb:Building package 'nlink_parser_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2', 'merge_install': False, 'path': '/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2', 'symlink_install': False, 'test_result_base': None}
+[0.510s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.512s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.513s] INFO:colcon.colcon_ros.task.catkin.build:Building ROS package in '/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces' with build type 'catkin'
+[0.514s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces'
+[0.519s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.520s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.529s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/safmc/nooploop_ws/src/serial' with build type 'ament_cmake'
+[0.530s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/safmc/nooploop_ws/src/serial'
+[0.530s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.537s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces
+[0.559s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/safmc/nooploop_ws/src/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/safmc/nooploop_ws/src/serial -DCMAKE_INSTALL_PREFIX=/home/safmc/nooploop_ws/src/install/serial
+[3.051s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/safmc/nooploop_ws/src/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/safmc/nooploop_ws/src/serial -DCMAKE_INSTALL_PREFIX=/home/safmc/nooploop_ws/src/install/serial
+[3.053s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/safmc/nooploop_ws/src/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/nooploop_ws/src/build/serial -- -j4 -l4
+[5.760s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/safmc/nooploop_ws/src/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/nooploop_ws/src/build/serial -- -j4 -l4
+[5.780s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/safmc/nooploop_ws/src/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/safmc/nooploop_ws/src/build/serial
+[5.806s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(serial)
+[5.807s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/safmc/nooploop_ws/src/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/safmc/nooploop_ws/src/build/serial
+[5.811s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial' for CMake module files
+[5.812s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial' for CMake config files
+[5.812s] Level 1:colcon.colcon_core.shell:create_environment_hook('serial', 'cmake_prefix_path')
+[5.812s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/safmc/nooploop_ws/src/install/serial/share/serial/hook/cmake_prefix_path.dsv'
+[5.813s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/safmc/nooploop_ws/src/install/serial/share/serial/hook/cmake_prefix_path.sh'
+[5.814s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial/lib'
+[5.814s] Level 1:colcon.colcon_core.shell:create_environment_hook('serial', 'ld_library_path_lib')
+[5.814s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/safmc/nooploop_ws/src/install/serial/share/serial/hook/ld_library_path_lib.dsv'
+[5.815s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/safmc/nooploop_ws/src/install/serial/share/serial/hook/ld_library_path_lib.sh'
+[5.815s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial/bin'
+[5.816s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial/lib/pkgconfig/serial.pc'
+[5.819s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial/lib/python3.12/site-packages'
+[5.820s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial/bin'
+[5.820s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/safmc/nooploop_ws/src/install/serial/share/serial/package.dsv'
+[5.821s] INFO:colcon.colcon_core.shell:Creating package script '/home/safmc/nooploop_ws/src/install/serial/share/serial/package.sh'
+[5.822s] INFO:colcon.colcon_core.shell:Creating package script '/home/safmc/nooploop_ws/src/install/serial/share/serial/package.bash'
+[5.823s] INFO:colcon.colcon_core.shell:Creating package script '/home/safmc/nooploop_ws/src/install/serial/share/serial/package.zsh'
+[5.824s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/safmc/nooploop_ws/src/install/serial/share/colcon-core/packages/serial)
+[5.825s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(serial)
+[5.825s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial' for CMake module files
+[5.826s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial' for CMake config files
+[5.826s] Level 1:colcon.colcon_core.shell:create_environment_hook('serial', 'cmake_prefix_path')
+[5.826s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/safmc/nooploop_ws/src/install/serial/share/serial/hook/cmake_prefix_path.dsv'
+[5.827s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/safmc/nooploop_ws/src/install/serial/share/serial/hook/cmake_prefix_path.sh'
+[5.827s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial/lib'
+[5.828s] Level 1:colcon.colcon_core.shell:create_environment_hook('serial', 'ld_library_path_lib')
+[5.828s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/safmc/nooploop_ws/src/install/serial/share/serial/hook/ld_library_path_lib.dsv'
+[5.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/safmc/nooploop_ws/src/install/serial/share/serial/hook/ld_library_path_lib.sh'
+[5.829s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial/bin'
+[5.829s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial/lib/pkgconfig/serial.pc'
+[5.829s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial/lib/python3.12/site-packages'
+[5.830s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/serial/bin'
+[5.830s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/safmc/nooploop_ws/src/install/serial/share/serial/package.dsv'
+[5.831s] INFO:colcon.colcon_core.shell:Creating package script '/home/safmc/nooploop_ws/src/install/serial/share/serial/package.sh'
+[5.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/safmc/nooploop_ws/src/install/serial/share/serial/package.bash'
+[5.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/safmc/nooploop_ws/src/install/serial/share/serial/package.zsh'
+[5.833s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/safmc/nooploop_ws/src/install/serial/share/colcon-core/packages/serial)
+[9.174s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces
+[9.177s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces -- -j4 -l4
+[20.833s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete was interrupted
+[20.833s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete again
+[20.845s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces' returned '-2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces -- -j4 -l4
+[20.847s] Level 1:colcon.colcon_core.shell:create_environment_hook('nlink_parser_ros2_interfaces', 'ros_package_path')
+[20.848s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/share/nlink_parser_ros2_interfaces/hook/ros_package_path.dsv'
+[20.849s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/share/nlink_parser_ros2_interfaces/hook/ros_package_path.sh'
+[20.851s] Level 1:colcon.colcon_ros.task.catkin:checking '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/lib/python3.12/site-packages'
+[20.852s] Level 1:colcon.colcon_core.shell:create_environment_hook('nlink_parser_ros2_interfaces', 'pkg_config_path')
+[20.852s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/share/nlink_parser_ros2_interfaces/hook/pkg_config_path.dsv'
+[20.853s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/share/nlink_parser_ros2_interfaces/hook/pkg_config_path.sh'
+[20.855s] Level 1:colcon.colcon_core.shell:create_environment_hook('nlink_parser_ros2_interfaces', 'pkg_config_path_multiarch')
+[20.855s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/share/nlink_parser_ros2_interfaces/hook/pkg_config_path_multiarch.dsv'
+[20.856s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/share/nlink_parser_ros2_interfaces/hook/pkg_config_path_multiarch.sh'
+[20.857s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nlink_parser_ros2_interfaces)
+[20.857s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces' for CMake module files
+[20.858s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces' for CMake config files
+[20.860s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/bin'
+[20.860s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/lib/pkgconfig/nlink_parser_ros2_interfaces.pc'
+[20.861s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/lib/python3.12/site-packages'
+[20.862s] Level 1:colcon.colcon_core.environment:checking '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/bin'
+[20.862s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/share/nlink_parser_ros2_interfaces/package.dsv'
+[20.864s] INFO:colcon.colcon_core.shell:Creating package script '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/share/nlink_parser_ros2_interfaces/package.sh'
+[20.865s] INFO:colcon.colcon_core.shell:Creating package script '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/share/nlink_parser_ros2_interfaces/package.bash'
+[20.865s] INFO:colcon.colcon_core.shell:Creating package script '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/share/nlink_parser_ros2_interfaces/package.zsh'
+[20.866s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces/share/colcon-core/packages/nlink_parser_ros2_interfaces)
+[20.867s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished
+[20.867s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[20.867s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[20.867s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[20.879s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[20.879s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[20.879s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[20.930s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[20.931s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/safmc/nooploop_ws/src/install/local_setup.sh'
+[20.932s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/safmc/nooploop_ws/src/install/_local_setup_util_sh.py'
+[20.934s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/safmc/nooploop_ws/src/install/setup.sh'
+[20.935s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/safmc/nooploop_ws/src/install/local_setup.bash'
+[20.936s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/safmc/nooploop_ws/src/install/setup.bash'
+[20.937s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/safmc/nooploop_ws/src/install/local_setup.zsh'
+[20.938s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/safmc/nooploop_ws/src/install/setup.zsh'

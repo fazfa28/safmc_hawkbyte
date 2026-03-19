@@ -1,0 +1,47 @@
+[0.031s] Invoking command in '/home/safmc/ros2_ws/build/uwb_compass_fusion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/ros2_ws/build/uwb_compass_fusion -- -j4 -l4
+[0.359s] [  0%] Built target ament_cmake_python_copy_uwb_compass_fusion
+[0.444s] [100%] Built target fusion_node
+[0.712s] running egg_info
+[0.742s] writing uwb_compass_fusion.egg-info/PKG-INFO
+[0.743s] writing dependency_links to uwb_compass_fusion.egg-info/dependency_links.txt
+[0.744s] writing top-level names to uwb_compass_fusion.egg-info/top_level.txt
+[0.822s] reading manifest file 'uwb_compass_fusion.egg-info/SOURCES.txt'
+[0.824s] writing manifest file 'uwb_compass_fusion.egg-info/SOURCES.txt'
+[0.917s] [100%] Built target ament_cmake_python_build_uwb_compass_fusion_egg
+[0.939s] Invoked command in '/home/safmc/ros2_ws/build/uwb_compass_fusion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/ros2_ws/build/uwb_compass_fusion -- -j4 -l4
+[0.962s] Invoking command in '/home/safmc/ros2_ws/build/uwb_compass_fusion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/safmc/ros2_ws/build/uwb_compass_fusion
+[0.979s] -- Install configuration: ""
+[0.981s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/uwb_compass_fusion/fusion_node
+[0.981s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/pythonpath.sh
+[0.981s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/pythonpath.dsv
+[0.981s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info
+[0.981s] -- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/dependency_links.txt
+[0.981s] -- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/top_level.txt
+[0.981s] -- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/SOURCES.txt
+[0.982s] -- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/PKG-INFO
+[0.982s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion
+[0.982s] -- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/tfmini_node.py
+[0.982s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/compass_node.py
+[0.982s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/__init__.py
+[1.051s] Listing '/home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion'...
+[1.051s] Compiling '/home/safmc/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/tfmini_node.py'...
+[1.067s] -- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/uwb_compass_fusion/tfmini_node.py
+[1.067s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/lib/uwb_compass_fusion/compass_node.py
+[1.067s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/launch
+[1.068s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/launch/sensors.launch.py
+[1.068s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/ament_index/resource_index/package_run_dependencies/uwb_compass_fusion
+[1.068s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/ament_index/resource_index/parent_prefix_path/uwb_compass_fusion
+[1.069s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/ament_prefix_path.sh
+[1.069s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/ament_prefix_path.dsv
+[1.069s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/path.sh
+[1.069s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/path.dsv
+[1.069s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.bash
+[1.069s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.sh
+[1.069s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.zsh
+[1.069s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.dsv
+[1.069s] -- Installing: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/package.dsv
+[1.070s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/ament_index/resource_index/packages/uwb_compass_fusion
+[1.070s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/cmake/uwb_compass_fusionConfig.cmake
+[1.070s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/cmake/uwb_compass_fusionConfig-version.cmake
+[1.070s] -- Up-to-date: /home/safmc/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/package.xml
+[1.074s] Invoked command in '/home/safmc/ros2_ws/build/uwb_compass_fusion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/safmc/ros2_ws/build/uwb_compass_fusion

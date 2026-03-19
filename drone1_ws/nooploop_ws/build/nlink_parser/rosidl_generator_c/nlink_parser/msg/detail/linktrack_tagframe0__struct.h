@@ -1,0 +1,54 @@
+// generated from rosidl_generator_c/resource/idl__struct.h.em
+// with input from nlink_parser:msg/LinktrackTagframe0.idl
+// generated code does not contain a copyright notice
+
+// IWYU pragma: private, include "nlink_parser/msg/linktrack_tagframe0.h"
+
+
+#ifndef NLINK_PARSER__MSG__DETAIL__LINKTRACK_TAGFRAME0__STRUCT_H_
+#define NLINK_PARSER__MSG__DETAIL__LINKTRACK_TAGFRAME0__STRUCT_H_
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+#include <stdbool.h>
+#include <stddef.h>
+#include <stdint.h>
+
+// Constants defined in the message
+
+/// Struct defined in msg/LinktrackTagframe0 in the package nlink_parser.
+typedef struct nlink_parser__msg__LinktrackTagframe0
+{
+  uint8_t role;
+  uint8_t id;
+  uint32_t local_time;
+  uint32_t system_time;
+  float voltage;
+  float pos_3d[3];
+  float eop_3d[3];
+  float vel_3d[3];
+  float dis_arr[8];
+  float angle_3d[3];
+  float quaternion[4];
+  float imu_gyro_3d[3];
+  float imu_acc_3d[3];
+} nlink_parser__msg__LinktrackTagframe0;
+
+// Struct for a sequence of nlink_parser__msg__LinktrackTagframe0.
+typedef struct nlink_parser__msg__LinktrackTagframe0__Sequence
+{
+  nlink_parser__msg__LinktrackTagframe0 * data;
+  /// The number of valid items in data
+  size_t size;
+  /// The number of allocated items in data
+  size_t capacity;
+} nlink_parser__msg__LinktrackTagframe0__Sequence;
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif  // NLINK_PARSER__MSG__DETAIL__LINKTRACK_TAGFRAME0__STRUCT_H_

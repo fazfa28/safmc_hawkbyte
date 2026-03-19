@@ -1,0 +1,453 @@
+[0.000000] (-) TimerEvent: {}
+[0.000788] (nlink_parser_ros2_interfaces) JobQueued: {'identifier': 'nlink_parser_ros2_interfaces', 'dependencies': OrderedDict()}
+[0.000847] (serial) JobQueued: {'identifier': 'serial', 'dependencies': OrderedDict()}
+[0.000870] (nlink_parser_ros2) JobQueued: {'identifier': 'nlink_parser_ros2', 'dependencies': OrderedDict({'nlink_parser_ros2_interfaces': '/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces', 'serial': '/home/safmc/nooploop_ws/src/install/serial'})}
+[0.002036] (nlink_parser_ros2_interfaces) JobStarted: {'identifier': 'nlink_parser_ros2_interfaces'}
+[0.017862] (serial) JobStarted: {'identifier': 'serial'}
+[0.023356] (nlink_parser_ros2_interfaces) JobProgress: {'identifier': 'nlink_parser_ros2_interfaces', 'progress': 'cmake'}
+[0.024056] (nlink_parser_ros2_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces', '-DCATKIN_INSTALL_INTO_PREFIX_ROOT=0', '-DCMAKE_INSTALL_PREFIX=/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces'], 'cwd': '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'safmc', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/safmc', 'OLDPWD': '/home/safmc/nooploop_ws/src/serial', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2511', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4990', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'safmc', 'JOURNAL_STREAM': '8:25125', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'safmc', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/safmc-desktop:@/tmp/.ICE-unix/2734,unix/safmc-desktop:/tmp/.ICE-unix/2734', 'INVOCATION_ID': 'fab3779d3b094335a96906c75e605434', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.STOOK3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:feafa80d-7e56-49ae-8ff4-be26e7918898', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[0.040997] (serial) JobProgress: {'identifier': 'serial', 'progress': 'cmake'}
+[0.041943] (serial) Command: {'cmd': ['/usr/bin/cmake', '/home/safmc/nooploop_ws/src/serial', '-DCMAKE_INSTALL_PREFIX=/home/safmc/nooploop_ws/src/install/serial'], 'cwd': '/home/safmc/nooploop_ws/src/build/serial', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'safmc', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/safmc', 'OLDPWD': '/home/safmc/nooploop_ws/src/serial', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2511', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4990', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'safmc', 'JOURNAL_STREAM': '8:25125', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'safmc', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/safmc-desktop:@/tmp/.ICE-unix/2734,unix/safmc-desktop:/tmp/.ICE-unix/2734', 'INVOCATION_ID': 'fab3779d3b094335a96906c75e605434', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.STOOK3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:feafa80d-7e56-49ae-8ff4-be26e7918898', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/safmc/nooploop_ws/src/build/serial', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099521] (-) TimerEvent: {}
+[0.199923] (-) TimerEvent: {}
+[0.300328] (-) TimerEvent: {}
+[0.400752] (-) TimerEvent: {}
+[0.501241] (-) TimerEvent: {}
+[0.601675] (-) TimerEvent: {}
+[0.702508] (-) TimerEvent: {}
+[0.730109] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.730470] (serial) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.802537] (-) TimerEvent: {}
+[0.902940] (-) TimerEvent: {}
+[1.003366] (-) TimerEvent: {}
+[1.103794] (-) TimerEvent: {}
+[1.186093] (serial) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[1.186386] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[1.203919] (-) TimerEvent: {}
+[1.230137] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.230476] (serial) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.304097] (-) TimerEvent: {}
+[1.404827] (-) TimerEvent: {}
+[1.453162] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.453415] (serial) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.467837] (serial) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.468147] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.469204] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.469374] (serial) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.470307] (serial) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.470470] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.487055] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.487397] (serial) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.504933] (-) TimerEvent: {}
+[1.605341] (-) TimerEvent: {}
+[1.705099] (serial) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.705340] (-) TimerEvent: {}
+[1.705470] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.722227] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.722536] (serial) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.722695] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.722831] (serial) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.723322] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.723543] (serial) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.731007] (serial) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[1.731188] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[1.805500] (-) TimerEvent: {}
+[1.905861] (-) TimerEvent: {}
+[2.006225] (-) TimerEvent: {}
+[2.016929] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[2.017495] (serial) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[2.106331] (-) TimerEvent: {}
+[2.206693] (-) TimerEvent: {}
+[2.274848] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[2.285917] (serial) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[2.306784] (-) TimerEvent: {}
+[2.370154] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[2.396386] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[2.406936] (-) TimerEvent: {}
+[2.441440] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.491393] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.507045] (-) TimerEvent: {}
+[2.507326] (serial) StdoutLine: {'line': b'-- Configuring done (2.3s)\n'}
+[2.521507] (serial) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.525796] (serial) StdoutLine: {'line': b'-- Build files have been written to: /home/safmc/nooploop_ws/src/build/serial\n'}
+[2.539033] (serial) CommandEnded: {'returncode': 0}
+[2.539762] (serial) JobProgress: {'identifier': 'serial', 'progress': 'build'}
+[2.541302] (serial) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/safmc/nooploop_ws/src/build/serial', '--', '-j4', '-l4'], 'cwd': '/home/safmc/nooploop_ws/src/build/serial', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'safmc', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/safmc', 'OLDPWD': '/home/safmc/nooploop_ws/src/serial', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2511', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4990', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'safmc', 'JOURNAL_STREAM': '8:25125', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'safmc', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/safmc-desktop:@/tmp/.ICE-unix/2734,unix/safmc-desktop:/tmp/.ICE-unix/2734', 'INVOCATION_ID': 'fab3779d3b094335a96906c75e605434', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.STOOK3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:feafa80d-7e56-49ae-8ff4-be26e7918898', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/safmc/nooploop_ws/src/build/serial', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[2.607166] (-) TimerEvent: {}
+[2.637584] (serial) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o\x1b[0m\n'}
+[2.637898] (serial) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o\x1b[0m\n'}
+[2.638076] (serial) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o\x1b[0m\n'}
+[2.707290] (-) TimerEvent: {}
+[2.791878] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[2.805219] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.808884] (-) TimerEvent: {}
+[2.909392] (-) TimerEvent: {}
+[3.009913] (-) TimerEvent: {}
+[3.111260] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[3.111680] (-) TimerEvent: {}
+[3.165702] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[3.211847] (-) TimerEvent: {}
+[3.235414] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.312167] (-) TimerEvent: {}
+[3.413050] (-) TimerEvent: {}
+[3.463300] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[3.480119] (serial) StderrLine: {'line': b'\x1b[01m\x1b[K/home/safmc/nooploop_ws/src/serial/src/impl/list_ports/list_ports_linux.cc:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::__cxx11::basic_string<char> >\x1b[01;32m\x1b[K glob\x1b[m\x1b[K(const std::vector<std::__cxx11::basic_string<char> >&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.480591] (serial) StderrLine: {'line': b'\x1b[01m\x1b[K/home/safmc/nooploop_ws/src/serial/src/impl/list_ports/list_ports_linux.cc:66:40:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.480778] (serial) StderrLine: {'line': b'   66 |     for(int path_index = 0; \x1b[01;35m\x1b[Kpath_index < glob_results.gl_pathc\x1b[m\x1b[K; path_index++)\n'}
+[3.480939] (serial) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.481286] (serial) StderrLine: {'line': b'\x1b[01m\x1b[K/home/safmc/nooploop_ws/src/serial/src/impl/list_ports/list_ports_linux.cc:57:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[Kglob_retval\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable\x07-Wunused-but-set-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.481493] (serial) StderrLine: {'line': b'   57 |     int \x1b[01;35m\x1b[Kglob_retval\x1b[m\x1b[K = glob(patterns[0].c_str(), 0, NULL, &glob_results);\n'}
+[3.481605] (serial) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.483688] (serial) StderrLine: {'line': b'\x1b[01m\x1b[K/home/safmc/nooploop_ws/src/serial/src/impl/list_ports/list_ports_linux.cc:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kstd::string\x1b[01;32m\x1b[K format\x1b[m\x1b[K(const char*, ...)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.484032] (serial) StderrLine: {'line': b'\x1b[01m\x1b[K/home/safmc/nooploop_ws/src/serial/src/impl/list_ports/list_ports_linux.cc:246:31:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.484232] (serial) StderrLine: {'line': b'  246 |         else if( \x1b[01;35m\x1b[Kreturn_value >= buffer_size_bytes\x1b[m\x1b[K )\n'}
+[3.484383] (serial) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.505403] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[3.513204] (-) TimerEvent: {}
+[3.565646] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[3.614137] (-) TimerEvent: {}
+[3.714648] (-) TimerEvent: {}
+[3.817857] (-) TimerEvent: {}
+[3.918614] (-) TimerEvent: {}
+[4.023209] (-) TimerEvent: {}
+[4.125956] (-) TimerEvent: {}
+[4.153304] (serial) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX shared library libserial.so\x1b[0m\n'}
+[4.226231] (-) TimerEvent: {}
+[4.326926] (-) TimerEvent: {}
+[4.379147] (serial) StdoutLine: {'line': b'[ 66%] Built target serial\n'}
+[4.415622] (serial) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/serial_example.dir/examples/serial_example.cc.o\x1b[0m\n'}
+[4.427100] (-) TimerEvent: {}
+[4.527586] (-) TimerEvent: {}
+[4.627973] (-) TimerEvent: {}
+[4.728445] (-) TimerEvent: {}
+[4.828997] (-) TimerEvent: {}
+[4.929430] (-) TimerEvent: {}
+[5.011427] (serial) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable serial_example\x1b[0m\n'}
+[5.029555] (-) TimerEvent: {}
+[5.131112] (-) TimerEvent: {}
+[5.218982] (serial) StdoutLine: {'line': b'[100%] Built target serial_example\n'}
+[5.231216] (-) TimerEvent: {}
+[5.247803] (serial) CommandEnded: {'returncode': 0}
+[5.248827] (serial) JobProgress: {'identifier': 'serial', 'progress': 'install'}
+[5.266758] (serial) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/safmc/nooploop_ws/src/build/serial'], 'cwd': '/home/safmc/nooploop_ws/src/build/serial', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'safmc', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/safmc', 'OLDPWD': '/home/safmc/nooploop_ws/src/serial', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2511', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4990', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'safmc', 'JOURNAL_STREAM': '8:25125', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'safmc', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/safmc-desktop:@/tmp/.ICE-unix/2734,unix/safmc-desktop:/tmp/.ICE-unix/2734', 'INVOCATION_ID': 'fab3779d3b094335a96906c75e605434', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.STOOK3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:feafa80d-7e56-49ae-8ff4-be26e7918898', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/safmc/nooploop_ws/src/build/serial', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[5.282546] (serial) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.282994] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/lib/libserial.so\n'}
+[5.284215] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/include\n'}
+[5.284575] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/include/serial\n'}
+[5.284730] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/include/serial/serial.h\n'}
+[5.284923] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/include/serial/v8stdint.h\n'}
+[5.285126] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/include/serial/impl\n'}
+[5.285276] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/include/serial/impl/unix.h\n'}
+[5.285399] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/include/serial/impl/win.h\n'}
+[5.285720] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/lib/serial/serial_example\n'}
+[5.286549] (serial) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/safmc/nooploop_ws/src/install/serial/lib/serial/serial_example" to ""\n'}
+[5.286814] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/ament_index/resource_index/package_run_dependencies/serial\n'}
+[5.287246] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/ament_index/resource_index/parent_prefix_path/serial\n'}
+[5.287542] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/environment/ament_prefix_path.sh\n'}
+[5.287724] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/environment/ament_prefix_path.dsv\n'}
+[5.287898] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/environment/path.sh\n'}
+[5.288098] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/environment/path.dsv\n'}
+[5.288356] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/local_setup.bash\n'}
+[5.288557] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/local_setup.sh\n'}
+[5.288715] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/local_setup.zsh\n'}
+[5.288897] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/local_setup.dsv\n'}
+[5.289086] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/package.dsv\n'}
+[5.289363] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/ament_index/resource_index/packages/serial\n'}
+[5.289616] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/cmake/serialExport.cmake\n'}
+[5.289819] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/cmake/serialExport-noconfig.cmake\n'}
+[5.289983] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[5.290198] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/cmake/serialConfig.cmake\n'}
+[5.290731] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/cmake/serialConfig-version.cmake\n'}
+[5.291014] (serial) StdoutLine: {'line': b'-- Installing: /home/safmc/nooploop_ws/src/install/serial/share/serial/package.xml\n'}
+[5.294747] (serial) CommandEnded: {'returncode': 0}
+[5.321770] (serial) JobEnded: {'identifier': 'serial', 'rc': 0}
+[5.331550] (-) TimerEvent: {}
+[5.361802] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[5.431630] (-) TimerEvent: {}
+[5.532051] (-) TimerEvent: {}
+[5.632419] (-) TimerEvent: {}
+[5.732779] (-) TimerEvent: {}
+[5.833152] (-) TimerEvent: {}
+[5.933526] (-) TimerEvent: {}
+[6.033854] (-) TimerEvent: {}
+[6.134207] (-) TimerEvent: {}
+[6.234538] (-) TimerEvent: {}
+[6.334874] (-) TimerEvent: {}
+[6.435277] (-) TimerEvent: {}
+[6.522810] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.535396] (-) TimerEvent: {}
+[6.635716] (-) TimerEvent: {}
+[6.736070] (-) TimerEvent: {}
+[6.836407] (-) TimerEvent: {}
+[6.936806] (-) TimerEvent: {}
+[6.981664] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.987940] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[7.036940] (-) TimerEvent: {}
+[7.137367] (-) TimerEvent: {}
+[7.237729] (-) TimerEvent: {}
+[7.247594] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[7.337898] (-) TimerEvent: {}
+[7.438241] (-) TimerEvent: {}
+[7.538573] (-) TimerEvent: {}
+[7.638935] (-) TimerEvent: {}
+[7.739262] (-) TimerEvent: {}
+[7.839595] (-) TimerEvent: {}
+[7.939936] (-) TimerEvent: {}
+[8.040317] (-) TimerEvent: {}
+[8.141406] (-) TimerEvent: {}
+[8.241927] (-) TimerEvent: {}
+[8.342448] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[8.342828] (-) TimerEvent: {}
+[8.443286] (-) TimerEvent: {}
+[8.473784] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Configuring done (8.3s)\n'}
+[8.543381] (-) TimerEvent: {}
+[8.602073] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[8.607051] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'\x1b[33mCMake Warning:\n'}
+[8.607310] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'  Manually-specified variables were not used by the project:\n'}
+[8.607402] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'\n'}
+[8.607486] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'    CATKIN_INSTALL_INTO_PREFIX_ROOT\n'}
+[8.607562] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'\n'}
+[8.607635] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'\x1b[0m\n'}
+[8.624211] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces\n'}
+[8.643537] (-) TimerEvent: {}
+[8.661897] (nlink_parser_ros2_interfaces) CommandEnded: {'returncode': 0}
+[8.663088] (nlink_parser_ros2_interfaces) JobProgress: {'identifier': 'nlink_parser_ros2_interfaces', 'progress': 'build'}
+[8.663551] (nlink_parser_ros2_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces', '--', '-j4', '-l4'], 'cwd': '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'safmc', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/safmc', 'OLDPWD': '/home/safmc/nooploop_ws/src/serial', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2511', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4990', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'safmc', 'JOURNAL_STREAM': '8:25125', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'safmc', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/safmc-desktop:@/tmp/.ICE-unix/2734,unix/safmc-desktop:/tmp/.ICE-unix/2734', 'INVOCATION_ID': 'fab3779d3b094335a96906c75e605434', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'C.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.STOOK3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:feafa80d-7e56-49ae-8ff4-be26e7918898', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[8.743676] (-) TimerEvent: {}
+[8.775914] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[8.792497] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_copy_nlink_parser_ros2_interfaces\n'}
+[8.843778] (-) TimerEvent: {}
+[8.944089] (-) TimerEvent: {}
+[9.044431] (-) TimerEvent: {}
+[9.121786] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[9.122952] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'creating nlink_parser_ros2_interfaces.egg-info\n'}
+[9.144506] (-) TimerEvent: {}
+[9.149830] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'writing nlink_parser_ros2_interfaces.egg-info/PKG-INFO\n'}
+[9.153464] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'writing dependency_links to nlink_parser_ros2_interfaces.egg-info/dependency_links.txt\n'}
+[9.153586] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'writing top-level names to nlink_parser_ros2_interfaces.egg-info/top_level.txt\n'}
+[9.153691] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b"writing manifest file 'nlink_parser_ros2_interfaces.egg-info/SOURCES.txt'\n"}
+[9.223852] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b"reading manifest file 'nlink_parser_ros2_interfaces.egg-info/SOURCES.txt'\n"}
+[9.224642] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b"writing manifest file 'nlink_parser_ros2_interfaces.egg-info/SOURCES.txt'\n"}
+[9.244648] (-) TimerEvent: {}
+[9.313641] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_build_nlink_parser_ros2_interfaces_egg\n'}
+[9.344802] (-) TimerEvent: {}
+[9.445300] (-) TimerEvent: {}
+[9.548133] (-) TimerEvent: {}
+[9.596386] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  1%] Built target nlink_parser_ros2_interfaces__rosidl_generator_type_description\n'}
+[9.617942] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[9.641641] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[9.648277] (-) TimerEvent: {}
+[9.749222] (-) TimerEvent: {}
+[9.849701] (-) TimerEvent: {}
+[9.950101] (-) TimerEvent: {}
+[10.050412] (-) TimerEvent: {}
+[10.150711] (-) TimerEvent: {}
+[10.251000] (-) TimerEvent: {}
+[10.351328] (-) TimerEvent: {}
+[10.451651] (-) TimerEvent: {}
+[10.552025] (-) TimerEvent: {}
+[10.652353] (-) TimerEvent: {}
+[10.752706] (-) TimerEvent: {}
+[10.853042] (-) TimerEvent: {}
+[10.953383] (-) TimerEvent: {}
+[11.053900] (-) TimerEvent: {}
+[11.154381] (-) TimerEvent: {}
+[11.257421] (-) TimerEvent: {}
+[11.357839] (-) TimerEvent: {}
+[11.461416] (-) TimerEvent: {}
+[11.562056] (-) TimerEvent: {}
+[11.662673] (-) TimerEvent: {}
+[11.723375] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  2%] Built target nlink_parser_ros2_interfaces__cpp\n'}
+[11.762785] (-) TimerEvent: {}
+[11.863417] (-) TimerEvent: {}
+[11.963978] (-) TimerEvent: {}
+[12.067476] (-) TimerEvent: {}
+[12.167892] (-) TimerEvent: {}
+[12.269705] (-) TimerEvent: {}
+[12.342323] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_anchorframe0__description.c.o\x1b[0m\n'}
+[12.342727] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_anchorframe0__type_support.c.o\x1b[0m\n'}
+[12.342903] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node0__description.c.o\x1b[0m\n'}
+[12.343159] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_anchorframe0__functions.c.o\x1b[0m\n'}
+[12.371964] (-) TimerEvent: {}
+[12.445109] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node0__functions.c.o\x1b[0m\n'}
+[12.463127] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node0__type_support.c.o\x1b[0m\n'}
+[12.465061] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__description.c.o\x1b[0m\n'}
+[12.473195] (-) TimerEvent: {}
+[12.522418] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__functions.c.o\x1b[0m\n'}
+[12.557842] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__type_support.c.o\x1b[0m\n'}
+[12.576177] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node2__description.c.o\x1b[0m\n'}
+[12.577539] (-) TimerEvent: {}
+[12.585890] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node2__functions.c.o\x1b[0m\n'}
+[12.657191] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node2__type_support.c.o\x1b[0m\n'}
+[12.668981] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe0__description.c.o\x1b[0m\n'}
+[12.677660] (-) TimerEvent: {}
+[12.713418] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe0__functions.c.o\x1b[0m\n'}
+[12.742329] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe0__type_support.c.o\x1b[0m\n'}
+[12.747599] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe1__description.c.o\x1b[0m\n'}
+[12.778156] (-) TimerEvent: {}
+[12.784568] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe1__functions.c.o\x1b[0m\n'}
+[12.842580] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe1__type_support.c.o\x1b[0m\n'}
+[12.862051] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe2__description.c.o\x1b[0m\n'}
+[12.873708] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe2__functions.c.o\x1b[0m\n'}
+[12.878337] (-) TimerEvent: {}
+[12.931188] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe2__type_support.c.o\x1b[0m\n'}
+[12.955746] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe3__description.c.o\x1b[0m\n'}
+[12.973137] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe3__functions.c.o\x1b[0m\n'}
+[12.978508] (-) TimerEvent: {}
+[13.034109] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe3__type_support.c.o\x1b[0m\n'}
+[13.047330] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tag__description.c.o\x1b[0m\n'}
+[13.078661] (-) TimerEvent: {}
+[13.081196] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tag__functions.c.o\x1b[0m\n'}
+[13.133176] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tag__type_support.c.o\x1b[0m\n'}
+[13.135590] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tagframe0__description.c.o\x1b[0m\n'}
+[13.169323] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tagframe0__functions.c.o\x1b[0m\n'}
+[13.178864] (-) TimerEvent: {}
+[13.231590] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tagframe0__type_support.c.o\x1b[0m\n'}
+[13.235557] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_cascade__description.c.o\x1b[0m\n'}
+[13.249344] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_cascade__functions.c.o\x1b[0m\n'}
+[13.279054] (-) TimerEvent: {}
+[13.328672] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_cascade__type_support.c.o\x1b[0m\n'}
+[13.329063] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_frame0__description.c.o\x1b[0m\n'}
+[13.348109] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_frame0__functions.c.o\x1b[0m\n'}
+[13.379410] (-) TimerEvent: {}
+[13.402822] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_frame0__type_support.c.o\x1b[0m\n'}
+[13.439178] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_node0__description.c.o\x1b[0m\n'}
+[13.446993] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_node0__functions.c.o\x1b[0m\n'}
+[13.479532] (-) TimerEvent: {}
+[13.498657] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_node0__type_support.c.o\x1b[0m\n'}
+[13.513461] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_nodeframe0__description.c.o\x1b[0m\n'}
+[13.563178] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_nodeframe0__functions.c.o\x1b[0m\n'}
+[13.581554] (-) TimerEvent: {}
+[13.623459] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_nodeframe0__type_support.c.o\x1b[0m\n'}
+[13.656581] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node5__description.c.o\x1b[0m\n'}
+[13.681626] (-) TimerEvent: {}
+[13.692161] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node5__functions.c.o\x1b[0m\n'}
+[13.733080] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node5__type_support.c.o\x1b[0m\n'}
+[13.745406] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe5__description.c.o\x1b[0m\n'}
+[13.782345] (-) TimerEvent: {}
+[13.792886] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe5__functions.c.o\x1b[0m\n'}
+[13.839507] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe5__type_support.c.o\x1b[0m\n'}
+[13.856955] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node6__description.c.o\x1b[0m\n'}
+[13.860169] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node6__functions.c.o\x1b[0m\n'}
+[13.882563] (-) TimerEvent: {}
+[13.945331] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node6__type_support.c.o\x1b[0m\n'}
+[13.955127] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe6__description.c.o\x1b[0m\n'}
+[13.975625] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe6__functions.c.o\x1b[0m\n'}
+[13.982705] (-) TimerEvent: {}
+[14.023636] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe6__type_support.c.o\x1b[0m\n'}
+[14.082823] (-) TimerEvent: {}
+[14.096283] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[32m\x1b[1mLinking C shared library libnlink_parser_ros2_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[14.182942] (-) TimerEvent: {}
+[14.214484] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 29%] Built target nlink_parser_ros2_interfaces__rosidl_generator_c\n'}
+[14.242248] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[14.242652] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 30%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[14.243371] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 30%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[14.250508] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[14.284165] (-) TimerEvent: {}
+[14.387136] (-) TimerEvent: {}
+[14.487701] (-) TimerEvent: {}
+[14.588308] (-) TimerEvent: {}
+[14.688717] (-) TimerEvent: {}
+[14.789077] (-) TimerEvent: {}
+[14.889451] (-) TimerEvent: {}
+[14.991254] (-) TimerEvent: {}
+[15.091672] (-) TimerEvent: {}
+[15.194344] (-) TimerEvent: {}
+[15.294796] (-) TimerEvent: {}
+[15.396097] (-) TimerEvent: {}
+[15.496450] (-) TimerEvent: {}
+[15.596887] (-) TimerEvent: {}
+[15.700677] (-) TimerEvent: {}
+[15.780375] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_anchorframe0__type_support.cpp.o\x1b[0m\n'}
+[15.800781] (-) TimerEvent: {}
+[15.901273] (-) TimerEvent: {}
+[16.001653] (-) TimerEvent: {}
+[16.103598] (-) TimerEvent: {}
+[16.207651] (-) TimerEvent: {}
+[16.311191] (-) TimerEvent: {}
+[16.411821] (-) TimerEvent: {}
+[16.513318] (-) TimerEvent: {}
+[16.615425] (-) TimerEvent: {}
+[16.628967] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_anchorframe0__type_support.c.o\x1b[0m\n'}
+[16.715632] (-) TimerEvent: {}
+[16.739028] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node0__type_support.c.o\x1b[0m\n'}
+[16.815792] (-) TimerEvent: {}
+[16.827246] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_node0__type_support.cpp.o\x1b[0m\n'}
+[16.844639] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__type_support.c.o\x1b[0m\n'}
+[16.915967] (-) TimerEvent: {}
+[16.947970] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node2__type_support.c.o\x1b[0m\n'}
+[17.016312] (-) TimerEvent: {}
+[17.044224] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe0__type_support.c.o\x1b[0m\n'}
+[17.109310] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_anchorframe0__type_support_c.cpp.o\x1b[0m\n'}
+[17.109910] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser_ros2_interfaces/msg/detail/dds_fastrtps/linktrack_anchorframe0__type_support.cpp.o\x1b[0m\n'}
+[17.116444] (-) TimerEvent: {}
+[17.153993] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe1__type_support.c.o\x1b[0m\n'}
+[17.216606] (-) TimerEvent: {}
+[17.272515] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe2__type_support.c.o\x1b[0m\n'}
+[17.316750] (-) TimerEvent: {}
+[17.412238] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe3__type_support.c.o\x1b[0m\n'}
+[17.416918] (-) TimerEvent: {}
+[17.516095] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tag__type_support.c.o\x1b[0m\n'}
+[17.517039] (-) TimerEvent: {}
+[17.617454] (-) TimerEvent: {}
+[17.623522] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tagframe0__type_support.c.o\x1b[0m\n'}
+[17.676363] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_node1__type_support.cpp.o\x1b[0m\n'}
+[17.717656] (-) TimerEvent: {}
+[17.762830] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_cascade__type_support.c.o\x1b[0m\n'}
+[17.817829] (-) TimerEvent: {}
+[17.870810] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_frame0__type_support.c.o\x1b[0m\n'}
+[17.917974] (-) TimerEvent: {}
+[17.969483] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_node0__type_support.c.o\x1b[0m\n'}
+[18.018153] (-) TimerEvent: {}
+[18.075250] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_nodeframe0__type_support.c.o\x1b[0m\n'}
+[18.118292] (-) TimerEvent: {}
+[18.180218] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node5__type_support.c.o\x1b[0m\n'}
+[18.218452] (-) TimerEvent: {}
+[18.270391] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe5__type_support.c.o\x1b[0m\n'}
+[18.318626] (-) TimerEvent: {}
+[18.385857] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node6__type_support.c.o\x1b[0m\n'}
+[18.415207] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node0__type_support_c.cpp.o\x1b[0m\n'}
+[18.418786] (-) TimerEvent: {}
+[18.498167] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe6__type_support.c.o\x1b[0m\n'}
+[18.518988] (-) TimerEvent: {}
+[18.534366] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_node2__type_support.cpp.o\x1b[0m\n'}
+[18.543724] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser_ros2_interfaces/msg/detail/dds_fastrtps/linktrack_node0__type_support.cpp.o\x1b[0m\n'}
+[18.606692] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking C shared library libnlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[18.619132] (-) TimerEvent: {}
+[18.720317] (-) TimerEvent: {}
+[18.724101] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 45%] Built target nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c\n'}
+[18.760596] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[18.823108] (-) TimerEvent: {}
+[18.923584] (-) TimerEvent: {}
+[19.024094] (-) TimerEvent: {}
+[19.124618] (-) TimerEvent: {}
+[19.225125] (-) TimerEvent: {}
+[19.319897] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_nodeframe0__type_support.cpp.o\x1b[0m\n'}
+[19.325257] (-) TimerEvent: {}
+[19.426360] (-) TimerEvent: {}
+[19.528697] (-) TimerEvent: {}
+[19.584805] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__type_support_c.cpp.o\x1b[0m\n'}
+[19.631103] (-) TimerEvent: {}
+[19.731522] (-) TimerEvent: {}
+[19.769516] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser_ros2_interfaces/msg/detail/dds_fastrtps/linktrack_node1__type_support.cpp.o\x1b[0m\n'}
+[19.831724] (-) TimerEvent: {}
+[19.932268] (-) TimerEvent: {}
+[20.034147] (-) TimerEvent: {}
+[20.075739] (nlink_parser_ros2_interfaces) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_nodeframe1__type_support.cpp.o\x1b[0m\n'}
+[20.134280] (-) TimerEvent: {}
+[20.237132] (-) TimerEvent: {}
+[20.324726] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/build.make:240: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser_ros2_interfaces/msg/detail/dds_fastrtps/linktrack_node1__type_support.cpp.o] Interrupt\n'}
+[20.325159] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/build.make:240: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__type_support_c.cpp.o] Interrupt\n'}
+[20.325358] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:320: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/all] Interrupt\n'}
+[20.325532] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:267: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/all] Interrupt\n'}
+[20.325890] (nlink_parser_ros2_interfaces) StderrLine: {'line': b"gmake[2]: *** Deleting file 'rosidl_typesupport_c/nlink_parser_ros2_interfaces/msg/linktrack_nodeframe0__type_support.cpp'\n"}
+[20.326079] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/build.make:226: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_nodeframe1__type_support.cpp.o] Interrupt\n'}
+[20.326226] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:426: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/all] Interrupt\n'}
+[20.328126] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_c.dir/build.make:111: rosidl_typesupport_c/nlink_parser_ros2_interfaces/msg/linktrack_nodeframe0__type_support.cpp] Interrupt\n'}
+[20.328513] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:371: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_c.dir/all] Interrupt\n'}
+[20.328721] (nlink_parser_ros2_interfaces) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Interrupt\n'}
+[20.332691] (nlink_parser_ros2_interfaces) CommandEnded: {'returncode': -2}
+[20.337283] (-) TimerEvent: {}
+[20.354729] (nlink_parser_ros2_interfaces) JobEnded: {'identifier': 'nlink_parser_ros2_interfaces', 'rc': 'SIGINT'}
+[20.355947] (nlink_parser_ros2) JobSkipped: {'identifier': 'nlink_parser_ros2'}
+[20.355991] (-) EventReactorShutdown: {}

@@ -1,0 +1,11 @@
+/home/safmc/drone2/nooploop_ws/build/serial/CMakeFiles/uninstall.dir
+/home/safmc/drone2/nooploop_ws/build/serial/CMakeFiles/serial_uninstall.dir
+/home/safmc/drone2/nooploop_ws/build/serial/CMakeFiles/serial.dir
+/home/safmc/drone2/nooploop_ws/build/serial/CMakeFiles/serial_example.dir
+/home/safmc/drone2/nooploop_ws/build/serial/CMakeFiles/test.dir
+/home/safmc/drone2/nooploop_ws/build/serial/CMakeFiles/edit_cache.dir
+/home/safmc/drone2/nooploop_ws/build/serial/CMakeFiles/rebuild_cache.dir
+/home/safmc/drone2/nooploop_ws/build/serial/CMakeFiles/list_install_components.dir
+/home/safmc/drone2/nooploop_ws/build/serial/CMakeFiles/install.dir
+/home/safmc/drone2/nooploop_ws/build/serial/CMakeFiles/install/local.dir
+/home/safmc/drone2/nooploop_ws/build/serial/CMakeFiles/install/strip.dir

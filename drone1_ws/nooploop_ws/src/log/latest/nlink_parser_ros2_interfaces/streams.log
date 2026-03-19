@@ -1,0 +1,164 @@
+[0.022s] Invoking command in '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces
+[0.728s] -- The C compiler identification is GNU 13.3.0
+[1.184s] -- The CXX compiler identification is GNU 13.3.0
+[1.228s] -- Detecting C compiler ABI info
+[1.451s] -- Detecting C compiler ABI info - done
+[1.465s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.467s] -- Detecting C compile features
+[1.468s] -- Detecting C compile features - done
+[1.484s] -- Detecting CXX compiler ABI info
+[1.703s] -- Detecting CXX compiler ABI info - done
+[1.720s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.720s] -- Detecting CXX compile features
+[1.721s] -- Detecting CXX compile features - done
+[1.728s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.015s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.272s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.368s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.394s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.439s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.489s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.789s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.803s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.109s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[3.163s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[3.233s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.461s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[3.503s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[3.563s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[5.359s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[6.520s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.979s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.985s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[7.245s] -- Found PythonExtra: /usr/bin/python3  
+[8.340s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[8.471s] -- Configuring done (8.3s)
+[8.599s] -- Generating done (0.1s)
+[8.604s] [33mCMake Warning:
+[8.605s]   Manually-specified variables were not used by the project:
+[8.605s] 
+[8.605s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[8.605s] 
+[8.605s] [0m
+[8.622s] -- Build files have been written to: /home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces
+[8.660s] Invoked command in '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/safmc/nooploop_ws/src/nlink_parser_ros2/nlink_parser_ros2_interfaces -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/safmc/nooploop_ws/src/install/nlink_parser_ros2_interfaces
+[8.662s] Invoking command in '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces -- -j4 -l4
+[8.773s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[8.790s] [  1%] Built target ament_cmake_python_copy_nlink_parser_ros2_interfaces
+[9.119s] running egg_info
+[9.120s] creating nlink_parser_ros2_interfaces.egg-info
+[9.151s] writing nlink_parser_ros2_interfaces.egg-info/PKG-INFO
+[9.151s] writing dependency_links to nlink_parser_ros2_interfaces.egg-info/dependency_links.txt
+[9.151s] writing top-level names to nlink_parser_ros2_interfaces.egg-info/top_level.txt
+[9.151s] writing manifest file 'nlink_parser_ros2_interfaces.egg-info/SOURCES.txt'
+[9.221s] reading manifest file 'nlink_parser_ros2_interfaces.egg-info/SOURCES.txt'
+[9.222s] writing manifest file 'nlink_parser_ros2_interfaces.egg-info/SOURCES.txt'
+[9.311s] [  1%] Built target ament_cmake_python_build_nlink_parser_ros2_interfaces_egg
+[9.594s] [  1%] Built target nlink_parser_ros2_interfaces__rosidl_generator_type_description
+[9.615s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[9.639s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[11.724s] [  2%] Built target nlink_parser_ros2_interfaces__cpp
+[12.340s] [  4%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_anchorframe0__description.c.o[0m
+[12.340s] [  4%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_anchorframe0__type_support.c.o[0m
+[12.340s] [  4%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node0__description.c.o[0m
+[12.340s] [  4%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_anchorframe0__functions.c.o[0m
+[12.443s] [  4%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node0__functions.c.o[0m
+[12.461s] [  5%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node0__type_support.c.o[0m
+[12.463s] [  5%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__description.c.o[0m
+[12.520s] [  6%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__functions.c.o[0m
+[12.555s] [  6%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__type_support.c.o[0m
+[12.574s] [  7%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node2__description.c.o[0m
+[12.584s] [  7%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node2__functions.c.o[0m
+[12.655s] [  8%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node2__type_support.c.o[0m
+[12.667s] [  8%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe0__description.c.o[0m
+[12.713s] [  9%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe0__functions.c.o[0m
+[12.740s] [  9%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe0__type_support.c.o[0m
+[12.745s] [ 10%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe1__description.c.o[0m
+[12.782s] [ 10%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe1__functions.c.o[0m
+[12.840s] [ 11%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe1__type_support.c.o[0m
+[12.860s] [ 11%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe2__description.c.o[0m
+[12.871s] [ 12%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe2__functions.c.o[0m
+[12.929s] [ 12%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe2__type_support.c.o[0m
+[12.953s] [ 13%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe3__description.c.o[0m
+[12.971s] [ 13%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe3__functions.c.o[0m
+[13.032s] [ 14%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe3__type_support.c.o[0m
+[13.045s] [ 14%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tag__description.c.o[0m
+[13.079s] [ 15%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tag__functions.c.o[0m
+[13.131s] [ 15%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tag__type_support.c.o[0m
+[13.133s] [ 16%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tagframe0__description.c.o[0m
+[13.167s] [ 16%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tagframe0__functions.c.o[0m
+[13.229s] [ 17%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tagframe0__type_support.c.o[0m
+[13.233s] [ 17%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_cascade__description.c.o[0m
+[13.247s] [ 18%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_cascade__functions.c.o[0m
+[13.326s] [ 19%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_cascade__type_support.c.o[0m
+[13.326s] [ 19%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_frame0__description.c.o[0m
+[13.346s] [ 19%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_frame0__functions.c.o[0m
+[13.400s] [ 20%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_frame0__type_support.c.o[0m
+[13.437s] [ 20%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_node0__description.c.o[0m
+[13.445s] [ 21%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_node0__functions.c.o[0m
+[13.496s] [ 21%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_node0__type_support.c.o[0m
+[13.511s] [ 22%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_nodeframe0__description.c.o[0m
+[13.561s] [ 22%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_nodeframe0__functions.c.o[0m
+[13.622s] [ 23%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_nodeframe0__type_support.c.o[0m
+[13.655s] [ 23%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node5__description.c.o[0m
+[13.690s] [ 24%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node5__functions.c.o[0m
+[13.731s] [ 24%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node5__type_support.c.o[0m
+[13.743s] [ 25%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe5__description.c.o[0m
+[13.790s] [ 25%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe5__functions.c.o[0m
+[13.837s] [ 26%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe5__type_support.c.o[0m
+[13.855s] [ 26%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node6__description.c.o[0m
+[13.858s] [ 26%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node6__functions.c.o[0m
+[13.943s] [ 27%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node6__type_support.c.o[0m
+[13.953s] [ 27%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe6__description.c.o[0m
+[13.973s] [ 28%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe6__functions.c.o[0m
+[14.021s] [ 28%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe6__type_support.c.o[0m
+[14.094s] [ 29%] [32m[1mLinking C shared library libnlink_parser_ros2_interfaces__rosidl_generator_c.so[0m
+[14.212s] [ 29%] Built target nlink_parser_ros2_interfaces__rosidl_generator_c
+[14.240s] [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[14.240s] [ 30%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[14.241s] [ 30%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[14.248s] [ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[15.778s] [ 32%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_anchorframe0__type_support.cpp.o[0m
+[16.627s] [ 33%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_anchorframe0__type_support.c.o[0m
+[16.736s] [ 33%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node0__type_support.c.o[0m
+[16.825s] [ 33%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_node0__type_support.cpp.o[0m
+[16.842s] [ 34%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__type_support.c.o[0m
+[16.945s] [ 34%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node2__type_support.c.o[0m
+[17.042s] [ 35%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe0__type_support.c.o[0m
+[17.107s] [ 35%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_anchorframe0__type_support_c.cpp.o[0m
+[17.107s] [ 35%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser_ros2_interfaces/msg/detail/dds_fastrtps/linktrack_anchorframe0__type_support.cpp.o[0m
+[17.151s] [ 35%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe1__type_support.c.o[0m
+[17.270s] [ 36%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe2__type_support.c.o[0m
+[17.410s] [ 36%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe3__type_support.c.o[0m
+[17.514s] [ 37%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tag__type_support.c.o[0m
+[17.621s] [ 37%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_tagframe0__type_support.c.o[0m
+[17.674s] [ 38%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_node1__type_support.cpp.o[0m
+[17.760s] [ 39%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_cascade__type_support.c.o[0m
+[17.868s] [ 39%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/tofsense_frame0__type_support.c.o[0m
+[17.967s] [ 40%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_node0__type_support.c.o[0m
+[18.073s] [ 40%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_aoa_nodeframe0__type_support.c.o[0m
+[18.178s] [ 41%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node5__type_support.c.o[0m
+[18.268s] [ 41%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe5__type_support.c.o[0m
+[18.383s] [ 42%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node6__type_support.c.o[0m
+[18.413s] [ 43%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node0__type_support_c.cpp.o[0m
+[18.496s] [ 43%] [32mBuilding C object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_nodeframe6__type_support.c.o[0m
+[18.532s] [ 43%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_node2__type_support.cpp.o[0m
+[18.541s] [ 44%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser_ros2_interfaces/msg/detail/dds_fastrtps/linktrack_node0__type_support.cpp.o[0m
+[18.604s] [ 45%] [32m[1mLinking C shared library libnlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c.so[0m
+[18.722s] [ 45%] Built target nlink_parser_ros2_interfaces__rosidl_typesupport_introspection_c
+[18.758s] [ 45%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[19.317s] [ 45%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_nodeframe0__type_support.cpp.o[0m
+[19.582s] [ 45%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__type_support_c.cpp.o[0m
+[19.767s] [ 45%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser_ros2_interfaces/msg/detail/dds_fastrtps/linktrack_node1__type_support.cpp.o[0m
+[20.073s] [ 46%] [32mBuilding CXX object CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_nodeframe1__type_support.cpp.o[0m
+[20.322s] gmake[2]: *** [CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/build.make:240: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser_ros2_interfaces/msg/detail/dds_fastrtps/linktrack_node1__type_support.cpp.o] Interrupt
+[20.322s] gmake[2]: *** [CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/build.make:240: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser_ros2_interfaces/msg/detail/linktrack_node1__type_support_c.cpp.o] Interrupt
+[20.323s] gmake[1]: *** [CMakeFiles/Makefile2:320: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/all] Interrupt
+[20.323s] gmake[1]: *** [CMakeFiles/Makefile2:267: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/all] Interrupt
+[20.323s] gmake[2]: *** Deleting file 'rosidl_typesupport_c/nlink_parser_ros2_interfaces/msg/linktrack_nodeframe0__type_support.cpp'
+[20.323s] gmake[2]: *** [CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/build.make:226: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser_ros2_interfaces/msg/linktrack_nodeframe1__type_support.cpp.o] Interrupt
+[20.323s] gmake[1]: *** [CMakeFiles/Makefile2:426: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_cpp.dir/all] Interrupt
+[20.326s] gmake[2]: *** [CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_c.dir/build.make:111: rosidl_typesupport_c/nlink_parser_ros2_interfaces/msg/linktrack_nodeframe0__type_support.cpp] Interrupt
+[20.326s] gmake[1]: *** [CMakeFiles/Makefile2:371: CMakeFiles/nlink_parser_ros2_interfaces__rosidl_typesupport_c.dir/all] Interrupt
+[20.326s] gmake: *** [Makefile:146: all] Interrupt
+[20.330s] Invoked command in '/home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces' returned '-2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/nooploop_ws/src/build/nlink_parser_ros2_interfaces -- -j4 -l4
