@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "nlink_parser__py",
+		"source" : "/home/safmc/safmc_hawkbyte/build/nlink_parser/nlink_parser__py"
+	}
+}

@@ -1,0 +1,53 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Configuring done (2.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/safmc/safmc_hawkbyte/nooploop_ws/build/serial
+[ 33%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o[0m
+[ 66%] [32m[1mLinking CXX shared library libserial.so[0m
+[ 66%] Built target serial
+[ 83%] [32mBuilding CXX object CMakeFiles/serial_example.dir/examples/serial_example.cc.o[0m
+[100%] [32m[1mLinking CXX executable serial_example[0m
+[100%] Built target serial_example
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/include/serial/impl/unix.h
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/include/serial/impl/win.h
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/include/serial/serial.h
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/include/serial/v8stdint.h
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/lib/serial/serial_example
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/environment/ament_prefix_path.sh
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/environment/ament_prefix_path.dsv
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/environment/path.sh
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/environment/path.dsv
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/local_setup.bash
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/local_setup.sh
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/local_setup.zsh
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/local_setup.dsv
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/package.dsv
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/ament_index/resource_index/packages/serial
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/cmake/serialConfig.cmake
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/cmake/serialConfig-version.cmake
+-- Symlinking: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/package.xml
+-- Installing: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/lib/libserial.so
+-- Installing: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/cmake/serialExport.cmake
+-- Installing: /home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/share/serial/cmake/serialExport-noconfig.cmake

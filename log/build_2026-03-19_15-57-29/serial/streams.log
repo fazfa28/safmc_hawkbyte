@@ -1,0 +1,72 @@
+[0.015s] Invoking command in '/home/safmc/safmc_hawkbyte/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/safmc/safmc_hawkbyte/nooploop_ws/src/serial -DCMAKE_INSTALL_PREFIX=/home/safmc/safmc_hawkbyte/install/serial
+[0.124s] -- The C compiler identification is GNU 13.3.0
+[0.235s] -- The CXX compiler identification is GNU 13.3.0
+[0.263s] -- Detecting C compiler ABI info
+[0.442s] -- Detecting C compiler ABI info - done
+[0.456s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.456s] -- Detecting C compile features
+[0.457s] -- Detecting C compile features - done
+[0.472s] -- Detecting CXX compiler ABI info
+[0.662s] -- Detecting CXX compiler ABI info - done
+[0.679s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.680s] -- Detecting CXX compile features
+[0.681s] -- Detecting CXX compile features - done
+[0.684s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.974s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.220s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.439s] -- Configuring done (1.4s)
+[1.450s] -- Generating done (0.0s)
+[1.454s] -- Build files have been written to: /home/safmc/safmc_hawkbyte/build/serial
+[1.466s] Invoked command in '/home/safmc/safmc_hawkbyte/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/safmc/safmc_hawkbyte/nooploop_ws/src/serial -DCMAKE_INSTALL_PREFIX=/home/safmc/safmc_hawkbyte/install/serial
+[1.468s] Invoking command in '/home/safmc/safmc_hawkbyte/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/safmc_hawkbyte/build/serial -- -j4 -l4
+[1.551s] [ 33%] [32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o[0m
+[1.552s] [ 33%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o[0m
+[1.552s] [ 50%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o[0m
+[2.277s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/serial/src/impl/list_ports/list_ports_linux.cc:[m[K In function ‘[01m[Kstd::vector<std::__cxx11::basic_string<char> >[01;32m[K glob[m[K(const std::vector<std::__cxx11::basic_string<char> >&)[m[K’:
+[2.277s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/serial/src/impl/list_ports/list_ports_linux.cc:66:40:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[2.277s]    66 |     for(int path_index = 0; [01;35m[Kpath_index < glob_results.gl_pathc[m[K; path_index++)
+[2.277s]       |                             [01;35m[K~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.277s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/serial/src/impl/list_ports/list_ports_linux.cc:57:9:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kglob_retval[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[2.278s]    57 |     int [01;35m[Kglob_retval[m[K = glob(patterns[0].c_str(), 0, NULL, &glob_results);
+[2.278s]       |         [01;35m[K^~~~~~~~~~~[m[K
+[2.278s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/serial/src/impl/list_ports/list_ports_linux.cc:[m[K In function ‘[01m[Kstd::string[01;32m[K format[m[K(const char*, ...)[m[K’:
+[2.278s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/serial/src/impl/list_ports/list_ports_linux.cc:246:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[2.278s]   246 |         else if( [01;35m[Kreturn_value >= buffer_size_bytes[m[K )
+[2.278s]       |                  [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[2.728s] [ 66%] [32m[1mLinking CXX shared library libserial.so[0m
+[2.936s] [ 66%] Built target serial
+[2.972s] [ 83%] [32mBuilding CXX object CMakeFiles/serial_example.dir/examples/serial_example.cc.o[0m
+[3.480s] [100%] [32m[1mLinking CXX executable serial_example[0m
+[3.642s] [100%] Built target serial_example
+[3.664s] Invoked command in '/home/safmc/safmc_hawkbyte/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/safmc_hawkbyte/build/serial -- -j4 -l4
+[3.681s] Invoking command in '/home/safmc/safmc_hawkbyte/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/safmc/safmc_hawkbyte/build/serial
+[3.695s] -- Install configuration: ""
+[3.695s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/lib/libserial.so
+[3.696s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/include
+[3.696s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/include/serial
+[3.696s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/include/serial/impl
+[3.696s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/include/serial/impl/win.h
+[3.696s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/include/serial/impl/unix.h
+[3.696s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/include/serial/v8stdint.h
+[3.697s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/include/serial/serial.h
+[3.697s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/lib/serial/serial_example
+[3.698s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/serial/lib/serial/serial_example" to ""
+[3.698s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+[3.698s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+[3.698s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/environment/ament_prefix_path.sh
+[3.699s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/environment/ament_prefix_path.dsv
+[3.699s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/environment/path.sh
+[3.701s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/environment/path.dsv
+[3.701s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/local_setup.bash
+[3.701s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/local_setup.sh
+[3.701s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/local_setup.zsh
+[3.701s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/local_setup.dsv
+[3.701s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/package.dsv
+[3.701s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/ament_index/resource_index/packages/serial
+[3.701s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/cmake/serialExport.cmake
+[3.702s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/cmake/serialExport-noconfig.cmake
+[3.702s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/cmake/ament_cmake_export_targets-extras.cmake
+[3.702s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/cmake/serialConfig.cmake
+[3.702s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/cmake/serialConfig-version.cmake
+[3.702s] -- Installing: /home/safmc/safmc_hawkbyte/install/serial/share/serial/package.xml
+[3.704s] Invoked command in '/home/safmc/safmc_hawkbyte/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/safmc/safmc_hawkbyte/build/serial

@@ -2,7 +2,7 @@
 
 # since this file is sourced use either the provided AMENT_CURRENT_PREFIX
 # or fall back to the destination set at configure time
-: ${AMENT_CURRENT_PREFIX:="/home/safmc/drone2/ros2_ws/install/uwb_compass_fusion"}
+: ${AMENT_CURRENT_PREFIX:="/home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion"}
 if [ ! -d "$AMENT_CURRENT_PREFIX" ]; then
   if [ -z "$COLCON_CURRENT_PREFIX" ]; then
     echo "The compile time prefix path '$AMENT_CURRENT_PREFIX' doesn't " \

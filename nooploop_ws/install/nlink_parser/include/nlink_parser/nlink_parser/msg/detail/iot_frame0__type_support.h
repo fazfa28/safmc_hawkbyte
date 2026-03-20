@@ -1,0 +1,1 @@
+/home/safmc/safmc_hawkbyte/nooploop_ws/build/nlink_parser/rosidl_generator_c/nlink_parser/msg/detail/iot_frame0__type_support.h

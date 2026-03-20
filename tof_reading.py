@@ -1,6 +1,6 @@
 import serial
 
-ser = serial.Serial('/dev/ttyCH343USB0', 115200)
+ser = serial.Serial('/dev/ttyACM1', 115200)
 
 while True:
     if ser.read() == b'\x59':

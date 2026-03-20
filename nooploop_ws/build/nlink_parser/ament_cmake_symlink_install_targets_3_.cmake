@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/safmc/safmc_hawkbyte/nooploop_ws/build/nlink_parser/rosidl_generator_py/nlink_parser/nlink_parser_s__rosidl_typesupport_c.so" "TARGETS" "nlink_parser_s__rosidl_typesupport_c" "DESTINATION" "lib/python3.12/site-packages/nlink_parser")

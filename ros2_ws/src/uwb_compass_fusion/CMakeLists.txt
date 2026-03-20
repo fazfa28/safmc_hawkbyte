@@ -9,6 +9,7 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(ament_cmake_python REQUIRED)
 find_package(rclcpp REQUIRED)
+find_package(std_srvs REQUIRED)
 find_package(rclpy REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(sensor_msgs REQUIRED)
@@ -21,6 +22,7 @@ find_package(tf2_geometry_msgs REQUIRED)
 add_executable(fusion_node src/fusion_node.cpp)
 ament_target_dependencies(fusion_node
   rclcpp
+  std_srvs
   geometry_msgs
   sensor_msgs
   std_msgs

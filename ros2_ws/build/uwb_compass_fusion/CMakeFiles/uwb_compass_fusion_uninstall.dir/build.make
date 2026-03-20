@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/safmc/drone2/ros2_ws/src/uwb_compass_fusion
+CMAKE_SOURCE_DIR = /home/safmc/safmc_hawkbyte/ros2_ws/src/uwb_compass_fusion
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/safmc/drone2/ros2_ws/build/uwb_compass_fusion
+CMAKE_BINARY_DIR = /home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion
 
 # Utility rule file for uwb_compass_fusion_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/uwb_compass_fusion_uninstall.dir/compiler_depend.make
 include CMakeFiles/uwb_compass_fusion_uninstall.dir/progress.make
 
 CMakeFiles/uwb_compass_fusion_uninstall:
-	/usr/bin/cmake -P /home/safmc/drone2/ros2_ws/build/uwb_compass_fusion/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 uwb_compass_fusion_uninstall: CMakeFiles/uwb_compass_fusion_uninstall
 uwb_compass_fusion_uninstall: CMakeFiles/uwb_compass_fusion_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/uwb_compass_fusion_uninstall.dir/clean:
 .PHONY : CMakeFiles/uwb_compass_fusion_uninstall.dir/clean
 
 CMakeFiles/uwb_compass_fusion_uninstall.dir/depend:
-	cd /home/safmc/drone2/ros2_ws/build/uwb_compass_fusion && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/safmc/drone2/ros2_ws/src/uwb_compass_fusion /home/safmc/drone2/ros2_ws/src/uwb_compass_fusion /home/safmc/drone2/ros2_ws/build/uwb_compass_fusion /home/safmc/drone2/ros2_ws/build/uwb_compass_fusion /home/safmc/drone2/ros2_ws/build/uwb_compass_fusion/CMakeFiles/uwb_compass_fusion_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/safmc/safmc_hawkbyte/ros2_ws/src/uwb_compass_fusion /home/safmc/safmc_hawkbyte/ros2_ws/src/uwb_compass_fusion /home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion /home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion /home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion/CMakeFiles/uwb_compass_fusion_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/uwb_compass_fusion_uninstall.dir/depend
 

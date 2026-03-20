@@ -1,0 +1,411 @@
+[0.000000] (-) TimerEvent: {}
+[0.000288] (uwb_compass_fusion) JobQueued: {'identifier': 'uwb_compass_fusion', 'dependencies': OrderedDict()}
+[0.000753] (uwb_compass_fusion) JobStarted: {'identifier': 'uwb_compass_fusion'}
+[0.018409] (uwb_compass_fusion) JobProgress: {'identifier': 'uwb_compass_fusion', 'progress': 'cmake'}
+[0.019176] (uwb_compass_fusion) Command: {'cmd': ['/usr/bin/cmake', '/home/safmc/safmc_hawkbyte/ros2_ws/src/uwb_compass_fusion', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion'], 'cwd': '/home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'safmc', 'SSH_CLIENT': '192.168.0.40 37908 22', 'LC_TIME': 'en_SG.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/lib:/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/safmc', 'OLDPWD': '/home/safmc/safmc_hawkbyte/ros2_ws', 'SSH_TTY': '/dev/pts/3', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'en_SG.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'safmc', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '7', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'en_SG.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'en_SG.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/serial:/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_SG.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_SG.UTF-8', 'LC_IDENTIFICATION': 'en_SG.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.0.40 37908 192.168.0.200 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_SG.UTF-8', 'LC_PAPER': 'en_SG.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/serial:/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099738] (-) TimerEvent: {}
+[0.200138] (-) TimerEvent: {}
+[0.300509] (-) TimerEvent: {}
+[0.400854] (-) TimerEvent: {}
+[0.501203] (-) TimerEvent: {}
+[0.601674] (-) TimerEvent: {}
+[0.621402] (uwb_compass_fusion) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.701773] (-) TimerEvent: {}
+[0.802139] (-) TimerEvent: {}
+[0.902535] (-) TimerEvent: {}
+[0.994496] (uwb_compass_fusion) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[1.002648] (-) TimerEvent: {}
+[1.036733] (uwb_compass_fusion) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.102781] (-) TimerEvent: {}
+[1.203157] (-) TimerEvent: {}
+[1.230293] (uwb_compass_fusion) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.246285] (uwb_compass_fusion) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.247195] (uwb_compass_fusion) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.248130] (uwb_compass_fusion) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.263924] (uwb_compass_fusion) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.303293] (-) TimerEvent: {}
+[1.403692] (-) TimerEvent: {}
+[1.443092] (uwb_compass_fusion) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.460123] (uwb_compass_fusion) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.460526] (uwb_compass_fusion) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.461168] (uwb_compass_fusion) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.468368] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[1.503770] (-) TimerEvent: {}
+[1.604066] (-) TimerEvent: {}
+[1.697393] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.704144] (-) TimerEvent: {}
+[1.804396] (-) TimerEvent: {}
+[1.844293] (uwb_compass_fusion) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.904511] (-) TimerEvent: {}
+[1.925389] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[2.004615] (-) TimerEvent: {}
+[2.024707] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[2.053271] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[2.092817] (uwb_compass_fusion) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.104699] (-) TimerEvent: {}
+[2.133558] (uwb_compass_fusion) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.204813] (-) TimerEvent: {}
+[2.301814] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[2.304878] (-) TimerEvent: {}
+[2.309649] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.405007] (-) TimerEvent: {}
+[2.504562] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[2.505071] (-) TimerEvent: {}
+[2.540175] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[2.578196] (uwb_compass_fusion) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.605185] (-) TimerEvent: {}
+[2.705505] (-) TimerEvent: {}
+[2.760419] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)\n'}
+[2.804106] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found rclpy: 7.1.9 (/opt/ros/jazzy/share/rclpy/cmake)\n'}
+[2.805576] (-) TimerEvent: {}
+[2.808856] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[2.893898] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[2.905662] (-) TimerEvent: {}
+[2.956009] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found nlink_parser: 2.1.0 (/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser/share/nlink_parser/cmake)\n'}
+[3.005776] (-) TimerEvent: {}
+[3.012442] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found tf2: 0.36.19 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[3.026586] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.19 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[3.075816] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[3.079906] (uwb_compass_fusion) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[3.080155] (uwb_compass_fusion) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[3.105872] (-) TimerEvent: {}
+[3.206194] (-) TimerEvent: {}
+[3.306527] (-) TimerEvent: {}
+[3.406838] (-) TimerEvent: {}
+[3.507154] (-) TimerEvent: {}
+[3.607544] (-) TimerEvent: {}
+[3.707881] (-) TimerEvent: {}
+[3.758458] (uwb_compass_fusion) StdoutLine: {'line': b'-- Configuring done (3.6s)\n'}
+[3.791462] (uwb_compass_fusion) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[3.799628] (uwb_compass_fusion) StdoutLine: {'line': b'-- Build files have been written to: /home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion\n'}
+[3.807961] (-) TimerEvent: {}
+[3.826004] (uwb_compass_fusion) CommandEnded: {'returncode': 0}
+[3.826696] (uwb_compass_fusion) JobProgress: {'identifier': 'uwb_compass_fusion', 'progress': 'build'}
+[3.827443] (uwb_compass_fusion) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion', '--', '-j4', '-l4'], 'cwd': '/home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'safmc', 'SSH_CLIENT': '192.168.0.40 37908 22', 'LC_TIME': 'en_SG.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/lib:/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/safmc', 'OLDPWD': '/home/safmc/safmc_hawkbyte/ros2_ws', 'SSH_TTY': '/dev/pts/3', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'en_SG.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'safmc', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '7', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'en_SG.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'en_SG.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/serial:/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_SG.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_SG.UTF-8', 'LC_IDENTIFICATION': 'en_SG.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.0.40 37908 192.168.0.200 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_SG.UTF-8', 'LC_PAPER': 'en_SG.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/serial:/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[3.908117] (-) TimerEvent: {}
+[3.920274] (uwb_compass_fusion) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/fusion_node.dir/src/fusion_node.cpp.o\x1b[0m\n'}
+[3.936243] (uwb_compass_fusion) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_symlink_uwb_compass_fusion\n'}
+[4.008216] (-) TimerEvent: {}
+[4.108568] (-) TimerEvent: {}
+[4.208949] (-) TimerEvent: {}
+[4.282087] (uwb_compass_fusion) StdoutLine: {'line': b'running egg_info\n'}
+[4.283615] (uwb_compass_fusion) StdoutLine: {'line': b'creating uwb_compass_fusion.egg-info\n'}
+[4.309032] (-) TimerEvent: {}
+[4.313671] (uwb_compass_fusion) StdoutLine: {'line': b'writing uwb_compass_fusion.egg-info/PKG-INFO\n'}
+[4.314012] (uwb_compass_fusion) StdoutLine: {'line': b'writing dependency_links to uwb_compass_fusion.egg-info/dependency_links.txt\n'}
+[4.314256] (uwb_compass_fusion) StdoutLine: {'line': b'writing top-level names to uwb_compass_fusion.egg-info/top_level.txt\n'}
+[4.314440] (uwb_compass_fusion) StdoutLine: {'line': b"writing manifest file 'uwb_compass_fusion.egg-info/SOURCES.txt'\n"}
+[4.398695] (uwb_compass_fusion) StdoutLine: {'line': b"reading manifest file 'uwb_compass_fusion.egg-info/SOURCES.txt'\n"}
+[4.399550] (uwb_compass_fusion) StdoutLine: {'line': b"writing manifest file 'uwb_compass_fusion.egg-info/SOURCES.txt'\n"}
+[4.409153] (-) TimerEvent: {}
+[4.486199] (uwb_compass_fusion) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_build_uwb_compass_fusion_egg\n'}
+[4.509268] (-) TimerEvent: {}
+[4.609628] (-) TimerEvent: {}
+[4.709963] (-) TimerEvent: {}
+[4.810323] (-) TimerEvent: {}
+[4.910666] (-) TimerEvent: {}
+[5.010991] (-) TimerEvent: {}
+[5.111341] (-) TimerEvent: {}
+[5.211680] (-) TimerEvent: {}
+[5.312004] (-) TimerEvent: {}
+[5.412348] (-) TimerEvent: {}
+[5.512683] (-) TimerEvent: {}
+[5.613038] (-) TimerEvent: {}
+[5.713375] (-) TimerEvent: {}
+[5.813728] (-) TimerEvent: {}
+[5.914060] (-) TimerEvent: {}
+[6.014442] (-) TimerEvent: {}
+[6.114768] (-) TimerEvent: {}
+[6.215108] (-) TimerEvent: {}
+[6.315499] (-) TimerEvent: {}
+[6.415829] (-) TimerEvent: {}
+[6.516149] (-) TimerEvent: {}
+[6.616563] (-) TimerEvent: {}
+[6.716909] (-) TimerEvent: {}
+[6.817238] (-) TimerEvent: {}
+[6.917568] (-) TimerEvent: {}
+[7.017893] (-) TimerEvent: {}
+[7.118249] (-) TimerEvent: {}
+[7.218573] (-) TimerEvent: {}
+[7.318881] (-) TimerEvent: {}
+[7.419186] (-) TimerEvent: {}
+[7.519552] (-) TimerEvent: {}
+[7.619888] (-) TimerEvent: {}
+[7.720210] (-) TimerEvent: {}
+[7.820556] (-) TimerEvent: {}
+[7.920883] (-) TimerEvent: {}
+[8.021235] (-) TimerEvent: {}
+[8.121600] (-) TimerEvent: {}
+[8.221940] (-) TimerEvent: {}
+[8.322292] (-) TimerEvent: {}
+[8.422628] (-) TimerEvent: {}
+[8.522964] (-) TimerEvent: {}
+[8.623298] (-) TimerEvent: {}
+[8.723646] (-) TimerEvent: {}
+[8.823992] (-) TimerEvent: {}
+[8.924356] (-) TimerEvent: {}
+[9.024687] (-) TimerEvent: {}
+[9.125041] (-) TimerEvent: {}
+[9.225461] (-) TimerEvent: {}
+[9.325752] (-) TimerEvent: {}
+[9.426065] (-) TimerEvent: {}
+[9.526399] (-) TimerEvent: {}
+[9.626726] (-) TimerEvent: {}
+[9.727088] (-) TimerEvent: {}
+[9.827403] (-) TimerEvent: {}
+[9.927738] (-) TimerEvent: {}
+[10.028075] (-) TimerEvent: {}
+[10.128436] (-) TimerEvent: {}
+[10.228759] (-) TimerEvent: {}
+[10.329085] (-) TimerEvent: {}
+[10.429410] (-) TimerEvent: {}
+[10.529768] (-) TimerEvent: {}
+[10.630100] (-) TimerEvent: {}
+[10.730465] (-) TimerEvent: {}
+[10.830800] (-) TimerEvent: {}
+[10.931163] (-) TimerEvent: {}
+[11.031602] (-) TimerEvent: {}
+[11.131927] (-) TimerEvent: {}
+[11.232254] (-) TimerEvent: {}
+[11.332600] (-) TimerEvent: {}
+[11.432917] (-) TimerEvent: {}
+[11.533241] (-) TimerEvent: {}
+[11.633579] (-) TimerEvent: {}
+[11.733903] (-) TimerEvent: {}
+[11.834326] (-) TimerEvent: {}
+[11.934640] (-) TimerEvent: {}
+[12.034986] (-) TimerEvent: {}
+[12.135363] (-) TimerEvent: {}
+[12.235710] (-) TimerEvent: {}
+[12.336032] (-) TimerEvent: {}
+[12.436344] (-) TimerEvent: {}
+[12.536716] (-) TimerEvent: {}
+[12.637084] (-) TimerEvent: {}
+[12.737421] (-) TimerEvent: {}
+[12.837756] (-) TimerEvent: {}
+[12.938103] (-) TimerEvent: {}
+[13.038447] (-) TimerEvent: {}
+[13.138783] (-) TimerEvent: {}
+[13.239106] (-) TimerEvent: {}
+[13.339488] (-) TimerEvent: {}
+[13.439878] (-) TimerEvent: {}
+[13.540214] (-) TimerEvent: {}
+[13.640533] (-) TimerEvent: {}
+[13.740838] (-) TimerEvent: {}
+[13.841109] (-) TimerEvent: {}
+[13.941389] (-) TimerEvent: {}
+[14.041705] (-) TimerEvent: {}
+[14.142032] (-) TimerEvent: {}
+[14.242445] (-) TimerEvent: {}
+[14.342766] (-) TimerEvent: {}
+[14.443090] (-) TimerEvent: {}
+[14.543416] (-) TimerEvent: {}
+[14.643736] (-) TimerEvent: {}
+[14.744075] (-) TimerEvent: {}
+[14.844420] (-) TimerEvent: {}
+[14.944755] (-) TimerEvent: {}
+[15.045084] (-) TimerEvent: {}
+[15.145466] (-) TimerEvent: {}
+[15.245811] (-) TimerEvent: {}
+[15.346151] (-) TimerEvent: {}
+[15.446517] (-) TimerEvent: {}
+[15.546869] (-) TimerEvent: {}
+[15.647209] (-) TimerEvent: {}
+[15.747558] (-) TimerEvent: {}
+[15.847892] (-) TimerEvent: {}
+[15.948241] (-) TimerEvent: {}
+[16.048586] (-) TimerEvent: {}
+[16.148914] (-) TimerEvent: {}
+[16.249244] (-) TimerEvent: {}
+[16.349576] (-) TimerEvent: {}
+[16.449887] (-) TimerEvent: {}
+[16.550243] (-) TimerEvent: {}
+[16.650592] (-) TimerEvent: {}
+[16.750910] (-) TimerEvent: {}
+[16.851259] (-) TimerEvent: {}
+[16.951631] (-) TimerEvent: {}
+[17.052172] (-) TimerEvent: {}
+[17.152543] (-) TimerEvent: {}
+[17.252908] (-) TimerEvent: {}
+[17.353231] (-) TimerEvent: {}
+[17.453551] (-) TimerEvent: {}
+[17.553858] (-) TimerEvent: {}
+[17.654148] (-) TimerEvent: {}
+[17.754459] (-) TimerEvent: {}
+[17.854741] (-) TimerEvent: {}
+[17.955038] (-) TimerEvent: {}
+[18.055341] (-) TimerEvent: {}
+[18.155621] (-) TimerEvent: {}
+[18.255914] (-) TimerEvent: {}
+[18.356198] (-) TimerEvent: {}
+[18.456507] (-) TimerEvent: {}
+[18.556827] (-) TimerEvent: {}
+[18.657121] (-) TimerEvent: {}
+[18.757439] (-) TimerEvent: {}
+[18.857745] (-) TimerEvent: {}
+[18.958047] (-) TimerEvent: {}
+[19.058354] (-) TimerEvent: {}
+[19.158643] (-) TimerEvent: {}
+[19.258934] (-) TimerEvent: {}
+[19.359200] (-) TimerEvent: {}
+[19.459483] (-) TimerEvent: {}
+[19.559788] (-) TimerEvent: {}
+[19.660072] (-) TimerEvent: {}
+[19.760372] (-) TimerEvent: {}
+[19.860674] (-) TimerEvent: {}
+[19.960968] (-) TimerEvent: {}
+[20.061270] (-) TimerEvent: {}
+[20.161586] (-) TimerEvent: {}
+[20.261888] (-) TimerEvent: {}
+[20.362176] (-) TimerEvent: {}
+[20.462465] (-) TimerEvent: {}
+[20.562769] (-) TimerEvent: {}
+[20.663072] (-) TimerEvent: {}
+[20.763358] (-) TimerEvent: {}
+[20.863647] (-) TimerEvent: {}
+[20.963937] (-) TimerEvent: {}
+[21.064225] (-) TimerEvent: {}
+[21.164507] (-) TimerEvent: {}
+[21.264785] (-) TimerEvent: {}
+[21.365047] (-) TimerEvent: {}
+[21.465302] (-) TimerEvent: {}
+[21.565584] (-) TimerEvent: {}
+[21.665866] (-) TimerEvent: {}
+[21.766166] (-) TimerEvent: {}
+[21.866502] (-) TimerEvent: {}
+[21.966802] (-) TimerEvent: {}
+[22.067101] (-) TimerEvent: {}
+[22.167393] (-) TimerEvent: {}
+[22.267705] (-) TimerEvent: {}
+[22.368009] (-) TimerEvent: {}
+[22.468318] (-) TimerEvent: {}
+[22.568607] (-) TimerEvent: {}
+[22.668894] (-) TimerEvent: {}
+[22.769187] (-) TimerEvent: {}
+[22.869506] (-) TimerEvent: {}
+[22.969809] (-) TimerEvent: {}
+[23.070100] (-) TimerEvent: {}
+[23.170400] (-) TimerEvent: {}
+[23.270712] (-) TimerEvent: {}
+[23.371016] (-) TimerEvent: {}
+[23.471337] (-) TimerEvent: {}
+[23.571644] (-) TimerEvent: {}
+[23.671948] (-) TimerEvent: {}
+[23.772256] (-) TimerEvent: {}
+[23.872579] (-) TimerEvent: {}
+[23.972866] (-) TimerEvent: {}
+[24.073160] (-) TimerEvent: {}
+[24.173481] (-) TimerEvent: {}
+[24.273786] (-) TimerEvent: {}
+[24.374081] (-) TimerEvent: {}
+[24.474386] (-) TimerEvent: {}
+[24.574690] (-) TimerEvent: {}
+[24.674995] (-) TimerEvent: {}
+[24.775283] (-) TimerEvent: {}
+[24.875601] (-) TimerEvent: {}
+[24.975914] (-) TimerEvent: {}
+[25.076235] (-) TimerEvent: {}
+[25.176582] (-) TimerEvent: {}
+[25.276899] (-) TimerEvent: {}
+[25.377173] (-) TimerEvent: {}
+[25.477479] (-) TimerEvent: {}
+[25.577760] (-) TimerEvent: {}
+[25.678020] (-) TimerEvent: {}
+[25.778284] (-) TimerEvent: {}
+[25.878563] (-) TimerEvent: {}
+[25.978921] (-) TimerEvent: {}
+[26.079362] (-) TimerEvent: {}
+[26.179843] (-) TimerEvent: {}
+[26.280197] (-) TimerEvent: {}
+[26.380519] (-) TimerEvent: {}
+[26.480844] (-) TimerEvent: {}
+[26.581159] (-) TimerEvent: {}
+[26.681512] (-) TimerEvent: {}
+[26.781828] (-) TimerEvent: {}
+[26.882153] (-) TimerEvent: {}
+[26.982517] (-) TimerEvent: {}
+[27.082861] (-) TimerEvent: {}
+[27.183236] (-) TimerEvent: {}
+[27.283642] (-) TimerEvent: {}
+[27.383965] (-) TimerEvent: {}
+[27.484338] (-) TimerEvent: {}
+[27.584771] (-) TimerEvent: {}
+[27.685288] (-) TimerEvent: {}
+[27.785724] (-) TimerEvent: {}
+[27.886036] (-) TimerEvent: {}
+[27.986346] (-) TimerEvent: {}
+[28.086670] (-) TimerEvent: {}
+[28.187464] (-) TimerEvent: {}
+[28.288756] (-) TimerEvent: {}
+[28.389160] (-) TimerEvent: {}
+[28.420446] (uwb_compass_fusion) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable fusion_node\x1b[0m\n'}
+[28.489331] (-) TimerEvent: {}
+[28.589854] (-) TimerEvent: {}
+[28.690714] (-) TimerEvent: {}
+[28.791569] (-) TimerEvent: {}
+[28.892280] (-) TimerEvent: {}
+[28.992810] (-) TimerEvent: {}
+[29.093687] (-) TimerEvent: {}
+[29.194463] (-) TimerEvent: {}
+[29.294860] (-) TimerEvent: {}
+[29.395283] (-) TimerEvent: {}
+[29.495814] (-) TimerEvent: {}
+[29.596597] (-) TimerEvent: {}
+[29.697056] (-) TimerEvent: {}
+[29.797840] (-) TimerEvent: {}
+[29.898362] (-) TimerEvent: {}
+[29.999074] (-) TimerEvent: {}
+[30.099502] (-) TimerEvent: {}
+[30.199983] (-) TimerEvent: {}
+[30.300295] (-) TimerEvent: {}
+[30.400612] (-) TimerEvent: {}
+[30.501063] (-) TimerEvent: {}
+[30.601651] (-) TimerEvent: {}
+[30.639934] (uwb_compass_fusion) StdoutLine: {'line': b'[100%] Built target fusion_node\n'}
+[30.660090] (uwb_compass_fusion) CommandEnded: {'returncode': 0}
+[30.660826] (uwb_compass_fusion) JobProgress: {'identifier': 'uwb_compass_fusion', 'progress': 'install'}
+[30.677829] (uwb_compass_fusion) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion'], 'cwd': '/home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'safmc', 'SSH_CLIENT': '192.168.0.40 37908 22', 'LC_TIME': 'en_SG.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/serial/lib:/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/safmc', 'OLDPWD': '/home/safmc/safmc_hawkbyte/ros2_ws', 'SSH_TTY': '/dev/pts/3', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'en_SG.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'safmc', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '7', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'en_SG.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'en_SG.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/serial:/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_SG.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_SG.UTF-8', 'LC_IDENTIFICATION': 'en_SG.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.0.40 37908 192.168.0.200 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_SG.UTF-8', 'LC_PAPER': 'en_SG.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/safmc/safmc_hawkbyte/nooploop_ws/install/serial:/home/safmc/safmc_hawkbyte/nooploop_ws/install/nlink_parser:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[30.693091] (uwb_compass_fusion) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[30.694024] (uwb_compass_fusion) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[30.694544] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/uwb_compass_fusion/fusion_node\n'}
+[30.701741] (-) TimerEvent: {}
+[30.711748] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/pythonpath.sh\n'}
+[30.728951] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/pythonpath.dsv\n'}
+[30.745818] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/PKG-INFO\n'}
+[30.761747] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[30.778830] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[30.795118] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion-1.0.0-py3.12.egg-info/top_level.txt\n'}
+[30.801838] (-) TimerEvent: {}
+[30.811900] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/__init__.py\n'}
+[30.828823] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/compass_node.py\n'}
+[30.845931] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/tfmini_node.py\n'}
+[30.862406] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/uwb_compass_fusion/tfmini_node.py\n'}
+[30.879635] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/uwb_compass_fusion/compass_node.py\n'}
+[30.897203] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/launch/sensors.launch.py\n'}
+[30.901916] (-) TimerEvent: {}
+[30.913830] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/ament_index/resource_index/package_run_dependencies/uwb_compass_fusion\n'}
+[30.931021] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/ament_index/resource_index/parent_prefix_path/uwb_compass_fusion\n'}
+[30.947209] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/ament_prefix_path.sh\n'}
+[30.963775] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/ament_prefix_path.dsv\n'}
+[30.980989] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/path.sh\n'}
+[30.997436] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/environment/path.dsv\n'}
+[31.002016] (-) TimerEvent: {}
+[31.014042] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.bash\n'}
+[31.031209] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.sh\n'}
+[31.048142] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.zsh\n'}
+[31.064752] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/local_setup.dsv\n'}
+[31.080703] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/package.dsv\n'}
+[31.097619] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/ament_index/resource_index/packages/uwb_compass_fusion\n'}
+[31.102090] (-) TimerEvent: {}
+[31.114358] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/cmake/uwb_compass_fusionConfig.cmake\n'}
+[31.130656] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/cmake/uwb_compass_fusionConfig-version.cmake\n'}
+[31.146894] (uwb_compass_fusion) StdoutLine: {'line': b'-- Symlinking: /home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/share/uwb_compass_fusion/package.xml\n'}
+[31.202196] (-) TimerEvent: {}
+[31.244228] (uwb_compass_fusion) StdoutLine: {'line': b"Listing '/home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion'...\n"}
+[31.244541] (uwb_compass_fusion) StdoutLine: {'line': b"Compiling '/home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/__init__.py'...\n"}
+[31.244646] (uwb_compass_fusion) StdoutLine: {'line': b"Compiling '/home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/compass_node.py'...\n"}
+[31.244731] (uwb_compass_fusion) StdoutLine: {'line': b"Compiling '/home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion/lib/python3.12/site-packages/uwb_compass_fusion/tfmini_node.py'...\n"}
+[31.260953] (uwb_compass_fusion) CommandEnded: {'returncode': 0}
+[31.302278] (-) TimerEvent: {}
+[31.305633] (uwb_compass_fusion) JobEnded: {'identifier': 'uwb_compass_fusion', 'rc': 0}
+[31.306637] (-) EventReactorShutdown: {}

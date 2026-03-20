@@ -16,8 +16,8 @@ echo "Starting SAFMC sensor stack at $(date)" | tee "$LOG_FILE"
 source /opt/ros/jazzy/setup.bash
 
 # Source workspaces
-source /home/safmc/drone2/nooploop_ws/install/setup.bash
-source /home/safmc/drone2/ros2_ws/install/setup.bash
+source /home/safmc/safmc_hawkbyte/nooploop_ws/install/setup.bash
+source /home/safmc/safmc_hawkbyte/ros2_ws/install/setup.bash
 echo "Workspaces sourced" | tee -a "$LOG_FILE"
 
 # Wait for serial devices to be ready
@@ -35,7 +35,7 @@ done
 
 # Launch MAVROS in background
 echo "Launching MAVROS..." | tee -a "$LOG_FILE"
-ros2 launch mavros px4.launch fcu_url:=/dev/ttyACM0:921600 &
+ros2 launch mavros px4.launch fcu_url:=/dev/pixhawk:921600 &
 MAVROS_PID=$!
 sleep 3
 

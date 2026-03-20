@@ -1,0 +1,11 @@
+source;share/uwb_compass_fusion/hook/cmake_prefix_path.ps1
+source;share/uwb_compass_fusion/hook/cmake_prefix_path.dsv
+source;share/uwb_compass_fusion/hook/cmake_prefix_path.sh
+source;share/uwb_compass_fusion/hook/pythonpath.ps1
+source;share/uwb_compass_fusion/hook/pythonpath.dsv
+source;share/uwb_compass_fusion/hook/pythonpath.sh
+source;share/uwb_compass_fusion/local_setup.bash
+source;share/uwb_compass_fusion/local_setup.dsv
+source;share/uwb_compass_fusion/local_setup.ps1
+source;share/uwb_compass_fusion/local_setup.sh
+source;share/uwb_compass_fusion/local_setup.zsh

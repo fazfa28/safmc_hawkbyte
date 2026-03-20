@@ -1,0 +1,4 @@
+source;share/uwb_compass_fusion/local_setup.bash
+source;share/uwb_compass_fusion/local_setup.dsv
+source;share/uwb_compass_fusion/local_setup.sh
+source;share/uwb_compass_fusion/local_setup.zsh

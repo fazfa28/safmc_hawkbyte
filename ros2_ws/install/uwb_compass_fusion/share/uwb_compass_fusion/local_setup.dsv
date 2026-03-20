@@ -1,3 +1,1 @@
-source;share/uwb_compass_fusion/environment/ament_prefix_path.sh
-source;share/uwb_compass_fusion/environment/path.sh
-source;share/uwb_compass_fusion/environment/pythonpath.sh
+/home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion/ament_cmake_environment_hooks/local_setup.dsv

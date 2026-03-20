@@ -1,0 +1,1311 @@
+[0.016s] Invoking command in '/home/safmc/safmc_hawkbyte/build/nlink_parser': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser -DCMAKE_INSTALL_PREFIX=/home/safmc/safmc_hawkbyte/install/nlink_parser
+[0.127s] -- The C compiler identification is GNU 13.3.0
+[0.239s] -- The CXX compiler identification is GNU 13.3.0
+[0.267s] -- Detecting C compiler ABI info
+[0.444s] -- Detecting C compiler ABI info - done
+[0.458s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.458s] -- Detecting C compile features
+[0.459s] -- Detecting C compile features - done
+[0.473s] -- Detecting CXX compiler ABI info
+[0.668s] -- Detecting CXX compiler ABI info - done
+[0.683s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.686s] -- Detecting CXX compile features
+[0.686s] -- Detecting CXX compile features - done
+[0.690s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.981s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.215s] -- Found ament_cmake_gtest: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[1.220s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.314s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.342s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.381s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.437s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.540s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.754s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.768s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.020s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.072s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.131s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.350s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[2.394s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[2.413s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.932s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[5.112s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.581s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.587s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[5.794s] -- Found PythonExtra: /usr/bin/python3  
+[6.735s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[6.816s] [0mCMake Deprecation Warning at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+[6.816s]   Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+[6.816s]   rosidl_target_interfaces().  i.e:
+[6.816s] 
+[6.816s]     rosidl_get_typesupport_target(cpp_typesupport_target "${PROJECT_NAME}" "rosidl_typesupport_cpp")
+[6.816s]     target_link_libraries(${PROJECT_NAME}_node "${cpp_typesupport_target}")
+[6.816s] 
+[6.816s] Call Stack (most recent call first):
+[6.817s]   CMakeLists.txt:101 (rosidl_target_interfaces)
+[6.817s] 
+[6.817s] [0m
+[6.817s] [0mCMake Deprecation Warning at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+[6.817s]   Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+[6.817s]   rosidl_target_interfaces().  i.e:
+[6.817s] 
+[6.817s]     rosidl_get_typesupport_target(cpp_typesupport_target "${PROJECT_NAME}" "rosidl_typesupport_cpp")
+[6.818s]     target_link_libraries(${PROJECT_NAME}_node "${cpp_typesupport_target}")
+[6.818s] 
+[6.818s] Call Stack (most recent call first):
+[6.818s]   CMakeLists.txt:108 (rosidl_target_interfaces)
+[6.818s] 
+[6.818s] [0m
+[6.818s] [0mCMake Deprecation Warning at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+[6.818s]   Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+[6.818s]   rosidl_target_interfaces().  i.e:
+[6.819s] 
+[6.819s]     rosidl_get_typesupport_target(cpp_typesupport_target "${PROJECT_NAME}" "rosidl_typesupport_cpp")
+[6.819s]     target_link_libraries(${PROJECT_NAME}_node "${cpp_typesupport_target}")
+[6.819s] 
+[6.819s] Call Stack (most recent call first):
+[6.819s]   CMakeLists.txt:116 (rosidl_target_interfaces)
+[6.819s] 
+[6.819s] [0m
+[6.819s] [0mCMake Deprecation Warning at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+[6.820s]   Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+[6.820s]   rosidl_target_interfaces().  i.e:
+[6.820s] 
+[6.820s]     rosidl_get_typesupport_target(cpp_typesupport_target "${PROJECT_NAME}" "rosidl_typesupport_cpp")
+[6.820s]     target_link_libraries(${PROJECT_NAME}_node "${cpp_typesupport_target}")
+[6.820s] 
+[6.820s] Call Stack (most recent call first):
+[6.820s]   CMakeLists.txt:124 (rosidl_target_interfaces)
+[6.820s] 
+[6.820s] [0m
+[6.820s] [0mCMake Deprecation Warning at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+[6.820s]   Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+[6.821s]   rosidl_target_interfaces().  i.e:
+[6.821s] 
+[6.821s]     rosidl_get_typesupport_target(cpp_typesupport_target "${PROJECT_NAME}" "rosidl_typesupport_cpp")
+[6.821s]     target_link_libraries(${PROJECT_NAME}_node "${cpp_typesupport_target}")
+[6.821s] 
+[6.821s] Call Stack (most recent call first):
+[6.821s]   CMakeLists.txt:133 (rosidl_target_interfaces)
+[6.821s] 
+[6.821s] [0m
+[6.822s] [0mCMake Deprecation Warning at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+[6.822s]   Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+[6.822s]   rosidl_target_interfaces().  i.e:
+[6.822s] 
+[6.822s]     rosidl_get_typesupport_target(cpp_typesupport_target "${PROJECT_NAME}" "rosidl_typesupport_cpp")
+[6.822s]     target_link_libraries(${PROJECT_NAME}_node "${cpp_typesupport_target}")
+[6.822s] 
+[6.822s] Call Stack (most recent call first):
+[6.822s]   CMakeLists.txt:141 (rosidl_target_interfaces)
+[6.822s] 
+[6.822s] [0m
+[6.827s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[6.835s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[6.990s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[6.995s] -- Found Threads: TRUE  
+[6.995s] [0mCMake Deprecation Warning at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+[6.995s]   Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+[6.995s]   rosidl_target_interfaces().  i.e:
+[6.995s] 
+[6.995s]     rosidl_get_typesupport_target(cpp_typesupport_target "${PROJECT_NAME}" "rosidl_typesupport_cpp")
+[6.995s]     target_link_libraries(${PROJECT_NAME}_node "${cpp_typesupport_target}")
+[6.995s] 
+[6.996s] Call Stack (most recent call first):
+[6.996s]   CMakeLists.txt:156 (rosidl_target_interfaces)
+[6.996s] 
+[6.996s] [0m
+[7.013s] -- Configuring done (7.0s)
+[7.216s] -- Generating done (0.2s)
+[7.259s] -- Build files have been written to: /home/safmc/safmc_hawkbyte/build/nlink_parser
+[7.296s] Invoked command in '/home/safmc/safmc_hawkbyte/build/nlink_parser' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser -DCMAKE_INSTALL_PREFIX=/home/safmc/safmc_hawkbyte/install/nlink_parser
+[7.298s] Invoking command in '/home/safmc/safmc_hawkbyte/build/nlink_parser': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/safmc_hawkbyte/build/nlink_parser -- -j4 -l4
+[7.420s] [  0%] [32mBuilding CXX object extern/serial/CMakeFiles/serial.dir/src/serial.cc.o[0m
+[7.425s] [  0%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[7.442s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[7.447s] [  1%] Built target ament_cmake_python_copy_nlink_parser
+[7.510s] [  1%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[8.638s] [  1%] [32mBuilding CXX object extern/serial/CMakeFiles/serial.dir/src/impl/unix.cc.o[0m
+[9.447s] [  1%] Built target nlink_parser__rosidl_generator_type_description
+[9.502s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[9.584s] [  2%] [32mBuilding CXX object extern/serial/CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o[0m
+[9.660s] [  3%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[9.743s] [  3%] Built target gtest_main
+[9.772s] [  4%] [34m[1mGenerating C code for ROS interfaces[0m
+[10.178s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/extern/serial/src/impl/list_ports/list_ports_linux.cc:[m[K In function ‘[01m[Kstd::vector<std::__cxx11::basic_string<char> >[01;32m[K glob[m[K(const std::vector<std::__cxx11::basic_string<char> >&)[m[K’:
+[10.178s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/extern/serial/src/impl/list_ports/list_ports_linux.cc:66:40:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[10.178s]    66 |     for(int path_index = 0; [01;35m[Kpath_index < glob_results.gl_pathc[m[K; path_index++)
+[10.179s]       |                             [01;35m[K~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[10.179s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/extern/serial/src/impl/list_ports/list_ports_linux.cc:57:9:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kglob_retval[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[10.179s]    57 |     int [01;35m[Kglob_retval[m[K = glob(patterns[0].c_str(), 0, NULL, &glob_results);
+[10.179s]       |         [01;35m[K^~~~~~~~~~~[m[K
+[10.185s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/extern/serial/src/impl/list_ports/list_ports_linux.cc:[m[K In function ‘[01m[Kstd::string[01;32m[K format[m[K(const char*, ...)[m[K’:
+[10.185s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/extern/serial/src/impl/list_ports/list_ports_linux.cc:246:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[10.185s]   246 |         else if( [01;35m[Kreturn_value >= buffer_size_bytes[m[K )
+[10.185s]       |                  [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[10.524s] [  4%] [32m[1mLinking CXX shared library libserial.so[0m
+[10.718s] [  4%] Built target serial
+[11.167s] running egg_info
+[11.167s] creating nlink_parser.egg-info
+[11.200s] writing nlink_parser.egg-info/PKG-INFO
+[11.200s] writing dependency_links to nlink_parser.egg-info/dependency_links.txt
+[11.201s] writing top-level names to nlink_parser.egg-info/top_level.txt
+[11.204s] writing manifest file 'nlink_parser.egg-info/SOURCES.txt'
+[11.297s] reading manifest file 'nlink_parser.egg-info/SOURCES.txt'
+[11.301s] writing manifest file 'nlink_parser.egg-info/SOURCES.txt'
+[11.415s] [  4%] Built target ament_cmake_python_build_nlink_parser_egg
+[11.458s] [  4%] [32mBuilding CXX object CMakeFiles/nutils.dir/src/utils/protocol_extracter/nprotocol_base.cpp.o[0m
+[11.890s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_base.cpp:[m[K In member function ‘[01m[Kvirtual bool NProtocolBase::[01;32m[KVerify[m[K(const uint8_t*)[m[K’:
+[11.890s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_base.cpp:21:43:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.890s]    21 | bool NProtocolBase::Verify([01;35m[Kconst uint8_t *data[m[K) { return true; }
+[11.891s]       |                            [01;35m[K~~~~~~~~~~~~~~~^~~~[m[K
+[12.033s] [  4%] [32mBuilding CXX object CMakeFiles/nutils.dir/src/utils/protocol_extracter/nprotocol_extracter.cpp.o[0m
+[13.069s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_extracter.cpp:[m[K In member function ‘[01m[Kvoid NProtocolExtracter::[01;32m[KAddProtocol[m[K(NProtocolBase*)[m[K’:
+[13.069s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_extracter.cpp:16:39:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::__cxx11::basic_string<char>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[13.069s]    16 |   if ([01;35m[Kprotocol->fixed_header().size() > max_header_size_[m[K) {
+[13.069s]       |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~[m[K
+[13.071s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_extracter.cpp:[m[K In member function ‘[01m[Kvoid NProtocolExtracter::[01;32m[KRemoveProtocol[m[K(NProtocolBase*)[m[K’:
+[13.071s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_extracter.cpp:33:34:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::__cxx11::basic_string<char>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[13.071s]    33 |     if ([01;35m[Kp->fixed_header().size() > max_size[m[K) {
+[13.071s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[13.081s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_extracter.cpp:[m[K In member function ‘[01m[Kvoid NProtocolExtracter::[01;32m[KAddNewData[m[K(const std::string&)[m[K’:
+[13.082s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_extracter.cpp:100:22:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Klong unsigned int[m[K’ and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[13.084s]   100 |     if ([01;35m[Kheader_index < index_begin[m[K)
+[13.084s]       |         [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+[13.084s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_extracter.cpp:109:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::__cxx11::basic_string<char>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[13.084s]   109 |         if ([01;35m[Kincomplete_index == data_array.size()[m[K) {
+[13.084s]       |             [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[13.085s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_extracter.cpp:115:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::__cxx11::basic_string<char>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[13.085s]   115 |         if ([01;35m[Kincomplete_index == data_array.size()[m[K) {
+[13.085s]       |             [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[13.085s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_extracter.cpp:127:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::__cxx11::basic_string<char>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[13.085s]   127 |         if ([01;35m[Kincomplete_index == data_array.size()[m[K) {
+[13.085s]       |             [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[13.089s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_extracter.cpp:150:47:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::__cxx11::basic_string<char>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[13.089s]   150 |   if ([01;35m[Kincomplete_index + max_header_size_ - 1 <= data_array.size()[m[K) {
+[13.089s]       |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[13.089s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/protocol_extracter/nprotocol_extracter.cpp:153:44:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::__cxx11::basic_string<char>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[13.090s]   153 |     if ([01;35m[Kindex_begin + max_header_size_ - 1 <= data_array.size()[m[K) {
+[13.090s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[13.493s] [  5%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_utils.c.o[0m
+[13.596s] [  5%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_linktrack_anchorframe0.c.o[0m
+[13.707s] [  5%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_linktrack_tagframe0.c.o[0m
+[13.812s] [  6%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_linktrack_nodeframe0.c.o[0m
+[13.920s] [  6%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_linktrack_nodeframe1.c.o[0m
+[14.027s] [  6%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_linktrack_nodeframe2.c.o[0m
+[14.139s] [  7%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_linktrack_nodeframe3.c.o[0m
+[14.247s] [  7%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_linktrack_nodeframe4.c.o[0m
+[14.344s] [  7%] Built target nlink_parser__cpp
+[14.362s] [  7%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_linktrack_nodeframe5.c.o[0m
+[14.392s] [  7%] [32mBuilding CXX object extern/serial/CMakeFiles/serial_example.dir/examples/serial_example.cc.o[0m
+[14.474s] [  7%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_linktrack_nodeframe6.c.o[0m
+[14.611s] [  8%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_tofsense_frame0.c.o[0m
+[14.733s] [  8%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_tofsensem_frame0.c.o[0m
+[14.799s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/nlink_unpack/nlink_tofsensem_frame0.c:[m[K In function ‘[01m[KUnpackData[m[K’:
+[14.800s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/src/utils/nlink_unpack/nlink_tofsensem_frame0.c:43:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[14.800s]    43 |   if (tofm_frame0_size(data) [01;35m[K!=[m[K data_length) {
+[14.800s]       |                              [01;35m[K^~[m[K
+[14.847s] [  8%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_linktrack_aoa_nodeframe0.c.o[0m
+[14.972s] [  9%] [32mBuilding C object CMakeFiles/nutils.dir/src/utils/nlink_unpack/nlink_iot_frame0.c.o[0m
+[15.090s] [  9%] [32mBuilding CXX object CMakeFiles/nutils.dir/src/utils/init_serial.cpp.o[0m
+[15.221s] [ 10%] [32m[1mLinking CXX executable serial_example[0m
+[15.465s] [ 10%] Built target serial_example
+[15.563s] [ 10%] [32mBuilding CXX object CMakeFiles/nutils.dir/src/utils/nlink_protocol.cpp.o[0m
+[16.354s] [ 10%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_anchorframe0__description.c.o[0m
+[16.403s] [ 11%] [32mBuilding CXX object CMakeFiles/nutils.dir/src/utils/nutils.cpp.o[0m
+[16.442s] [ 11%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_anchorframe0__functions.c.o[0m
+[16.542s] [ 11%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_anchorframe0__type_support.c.o[0m
+[16.604s] [ 12%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node0__description.c.o[0m
+[16.684s] [ 12%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node0__functions.c.o[0m
+[16.797s] [ 12%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node0__type_support.c.o[0m
+[16.888s] [ 13%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node1__description.c.o[0m
+[16.988s] [ 13%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node1__functions.c.o[0m
+[17.039s] [ 13%] [32m[1mLinking CXX static library libgtest.a[0m
+[17.134s] [ 13%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node1__type_support.c.o[0m
+[17.219s] [ 14%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node2__description.c.o[0m
+[17.294s] [ 14%] Built target gtest
+[17.307s] [ 14%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node2__functions.c.o[0m
+[17.316s] [ 14%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node2__type_support.c.o[0m
+[17.392s] [ 14%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe0__description.c.o[0m
+[17.420s] [ 15%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe0__functions.c.o[0m
+[17.486s] [ 15%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe0__type_support.c.o[0m
+[17.543s] [ 15%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe1__description.c.o[0m
+[17.559s] [ 16%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe1__functions.c.o[0m
+[17.636s] [ 16%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe1__type_support.c.o[0m
+[17.681s] [ 16%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe2__description.c.o[0m
+[17.717s] [ 17%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe2__functions.c.o[0m
+[17.786s] [ 17%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe2__type_support.c.o[0m
+[17.857s] [ 17%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe3__description.c.o[0m
+[17.877s] [ 17%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe3__functions.c.o[0m
+[17.954s] [ 18%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe3__type_support.c.o[0m
+[18.009s] [ 18%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe4__description.c.o[0m
+[18.040s] [ 18%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe4__functions.c.o[0m
+[18.134s] [ 19%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe4__type_support.c.o[0m
+[18.177s] [ 19%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe5__description.c.o[0m
+[18.221s] [ 19%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe5__functions.c.o[0m
+[18.287s] [ 20%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe5__type_support.c.o[0m
+[18.350s] [ 20%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe6__description.c.o[0m
+[18.376s] [ 20%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe6__functions.c.o[0m
+[18.455s] [ 21%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_nodeframe6__type_support.c.o[0m
+[18.495s] [ 21%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_tag__description.c.o[0m
+[18.535s] [ 21%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_tag__functions.c.o[0m
+[18.595s] [ 21%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_tag__type_support.c.o[0m
+[18.668s] [ 22%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_tagframe0__description.c.o[0m
+[18.679s] [ 22%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_tagframe0__functions.c.o[0m
+[18.768s] [ 22%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_tagframe0__type_support.c.o[0m
+[18.814s] [ 23%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_cascade__description.c.o[0m
+[18.855s] [ 23%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_cascade__functions.c.o[0m
+[18.914s] [ 23%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_cascade__type_support.c.o[0m
+[18.994s] [ 24%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_frame0__description.c.o[0m
+[19.003s] [ 24%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_frame0__functions.c.o[0m
+[19.095s] [ 24%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_frame0__type_support.c.o[0m
+[19.128s] [ 24%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_aoa_node0__description.c.o[0m
+[19.222s] [ 25%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_aoa_node0__functions.c.o[0m
+[19.225s] [ 25%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_aoa_node0__type_support.c.o[0m
+[19.316s] [ 25%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__description.c.o[0m
+[19.342s] [ 26%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__functions.c.o[0m
+[19.420s] [ 26%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__type_support.c.o[0m
+[19.475s] [ 26%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node4_anchor__description.c.o[0m
+[19.505s] [ 27%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node4_anchor__functions.c.o[0m
+[19.579s] [ 27%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node4_anchor__type_support.c.o[0m
+[19.622s] [ 27%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node4_tag__description.c.o[0m
+[19.661s] [ 27%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node4_tag__functions.c.o[0m
+[19.726s] [ 28%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node4_tag__type_support.c.o[0m
+[19.789s] [ 28%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node5__description.c.o[0m
+[19.804s] [ 28%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node5__functions.c.o[0m
+[19.883s] [ 29%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node5__type_support.c.o[0m
+[19.914s] [ 29%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node6__description.c.o[0m
+[19.963s] [ 29%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node6__functions.c.o[0m
+[20.009s] [ 30%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/linktrack_node6__type_support.c.o[0m
+[20.084s] [ 30%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_m_frame0__description.c.o[0m
+[20.086s] [ 30%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_m_frame0__functions.c.o[0m
+[20.180s] [ 30%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_m_frame0__type_support.c.o[0m
+[20.206s] [ 31%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_m_frame0_pixel__description.c.o[0m
+[20.257s] [ 31%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_m_frame0_pixel__functions.c.o[0m
+[20.298s] [ 31%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/tofsense_m_frame0_pixel__type_support.c.o[0m
+[20.374s] [ 32%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/iot_frame0__description.c.o[0m
+[20.377s] [ 32%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/iot_frame0__functions.c.o[0m
+[20.471s] [ 32%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/iot_frame0__type_support.c.o[0m
+[20.495s] [ 33%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/iot_frame0_node__description.c.o[0m
+[20.553s] [ 33%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/iot_frame0_node__functions.c.o[0m
+[20.588s] [ 33%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_c.dir/rosidl_generator_c/nlink_parser/msg/detail/iot_frame0_node__type_support.c.o[0m
+[20.673s] [ 34%] [32m[1mLinking C shared library libnlink_parser__rosidl_generator_c.so[0m
+[20.830s] [ 34%] Built target nlink_parser__rosidl_generator_c
+[20.854s] [ 34%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[20.859s] [ 34%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[22.797s] [ 34%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_anchorframe0__type_support.cpp.o[0m
+[22.941s] [ 34%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[23.426s] [ 34%] [32m[1mLinking CXX shared library libnutils.so[0m
+[23.548s] [ 35%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_node0__type_support.cpp.o[0m
+[23.975s] [ 35%] Built target nutils
+[23.998s] [ 36%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[24.332s] [ 36%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_node1__type_support.cpp.o[0m
+[24.475s] [ 37%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_anchorframe0__type_support_c.cpp.o[0m
+[24.954s] [ 37%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_node2__type_support.cpp.o[0m
+[25.461s] [ 37%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_node0__type_support_c.cpp.o[0m
+[25.622s] [ 38%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_nodeframe0__type_support.cpp.o[0m
+[26.413s] [ 38%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_nodeframe1__type_support.cpp.o[0m
+[26.459s] [ 39%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_anchorframe0__type_support.cpp.o[0m
+[26.536s] [ 39%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_node1__type_support_c.cpp.o[0m
+[26.824s] [ 39%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_anchorframe0__type_support.c.o[0m
+[26.919s] [ 39%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_node0__type_support.c.o[0m
+[27.018s] [ 39%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_node1__type_support.c.o[0m
+[27.133s] [ 40%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_node2__type_support.c.o[0m
+[27.188s] [ 40%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_nodeframe2__type_support.cpp.o[0m
+[27.220s] [ 40%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_nodeframe0__type_support.c.o[0m
+[27.309s] [ 40%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_nodeframe1__type_support.c.o[0m
+[27.403s] [ 41%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_nodeframe2__type_support.c.o[0m
+[27.519s] [ 41%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_nodeframe3__type_support.c.o[0m
+[27.593s] [ 41%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_node2__type_support_c.cpp.o[0m
+[27.621s] [ 41%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_nodeframe4__type_support.c.o[0m
+[27.690s] [ 41%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_node0__type_support.cpp.o[0m
+[27.710s] [ 42%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_nodeframe5__type_support.c.o[0m
+[27.799s] [ 42%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_nodeframe6__type_support.c.o[0m
+[27.923s] [ 42%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_tag__type_support.c.o[0m
+[28.017s] [ 43%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_nodeframe3__type_support.cpp.o[0m
+[28.056s] [ 44%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_tagframe0__type_support.c.o[0m
+[28.210s] [ 44%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/tofsense_cascade__type_support.c.o[0m
+[28.375s] [ 44%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/tofsense_frame0__type_support.c.o[0m
+[28.564s] [ 44%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_aoa_node0__type_support.c.o[0m
+[28.704s] [ 45%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__type_support.c.o[0m
+[28.722s] [ 46%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_nodeframe0__type_support_c.cpp.o[0m
+[28.826s] [ 46%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_node4_anchor__type_support.c.o[0m
+[28.915s] [ 46%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_node4_tag__type_support.c.o[0m
+[28.946s] [ 46%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_nodeframe4__type_support.cpp.o[0m
+[29.013s] [ 47%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_node5__type_support.c.o[0m
+[29.105s] [ 47%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/linktrack_node6__type_support.c.o[0m
+[29.191s] [ 47%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_node1__type_support.cpp.o[0m
+[29.210s] [ 47%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/tofsense_m_frame0__type_support.c.o[0m
+[29.302s] [ 48%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/tofsense_m_frame0_pixel__type_support.c.o[0m
+[29.389s] [ 48%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/iot_frame0__type_support.c.o[0m
+[29.486s] [ 48%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nlink_parser/msg/detail/iot_frame0_node__type_support.c.o[0m
+[29.578s] [ 48%] [32m[1mLinking C shared library libnlink_parser__rosidl_typesupport_introspection_c.so[0m
+[29.684s] [ 48%] Built target nlink_parser__rosidl_typesupport_introspection_c
+[29.708s] [ 49%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_node2__type_support.cpp.o[0m
+[29.724s] [ 49%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_nodeframe5__type_support.cpp.o[0m
+[29.870s] [ 49%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_nodeframe1__type_support_c.cpp.o[0m
+[30.368s] [ 49%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_nodeframe6__type_support.cpp.o[0m
+[30.418s] [ 49%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[30.811s] [ 49%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_nodeframe0__type_support.cpp.o[0m
+[30.933s] [ 49%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_nodeframe2__type_support_c.cpp.o[0m
+[31.146s] [ 50%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_tag__type_support.cpp.o[0m
+[31.852s] [ 50%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_tagframe0__type_support.cpp.o[0m
+[31.934s] [ 50%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_nodeframe1__type_support.cpp.o[0m
+[32.010s] [ 51%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_nodeframe3__type_support_c.cpp.o[0m
+[32.408s] [ 51%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_anchorframe0__type_support.cpp.o[0m
+[32.510s] [ 52%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_node0__type_support.cpp.o[0m
+[32.600s] [ 52%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_node1__type_support.cpp.o[0m
+[32.631s] [ 52%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/tofsense_cascade__type_support.cpp.o[0m
+[32.695s] [ 52%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_node2__type_support.cpp.o[0m
+[32.790s] [ 52%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_nodeframe0__type_support.cpp.o[0m
+[32.876s] [ 53%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_nodeframe1__type_support.cpp.o[0m
+[32.965s] [ 53%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_nodeframe2__type_support.cpp.o[0m
+[33.065s] [ 53%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_nodeframe3__type_support.cpp.o[0m
+[33.100s] [ 53%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_nodeframe4__type_support_c.cpp.o[0m
+[33.128s] [ 54%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_nodeframe2__type_support.cpp.o[0m
+[33.158s] [ 55%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_nodeframe4__type_support.cpp.o[0m
+[33.252s] [ 55%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_nodeframe5__type_support.cpp.o[0m
+[33.341s] [ 56%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/tofsense_frame0__type_support.cpp.o[0m
+[33.347s] [ 56%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_nodeframe6__type_support.cpp.o[0m
+[33.457s] [ 57%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_tag__type_support.cpp.o[0m
+[33.552s] [ 57%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_tagframe0__type_support.cpp.o[0m
+[33.648s] [ 57%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/tofsense_cascade__type_support.cpp.o[0m
+[33.746s] [ 57%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/tofsense_frame0__type_support.cpp.o[0m
+[33.837s] [ 58%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_aoa_node0__type_support.cpp.o[0m
+[33.934s] [ 58%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_aoa_nodeframe0__type_support.cpp.o[0m
+[34.024s] [ 58%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_node4_anchor__type_support.cpp.o[0m
+[34.069s] [ 58%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_aoa_node0__type_support.cpp.o[0m
+[34.113s] [ 59%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_node4_tag__type_support.cpp.o[0m
+[34.195s] [ 59%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_nodeframe5__type_support_c.cpp.o[0m
+[34.205s] [ 59%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_node5__type_support.cpp.o[0m
+[34.294s] [ 59%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/linktrack_node6__type_support.cpp.o[0m
+[34.386s] [ 60%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/tofsense_m_frame0__type_support.cpp.o[0m
+[34.386s] [ 60%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_nodeframe3__type_support.cpp.o[0m
+[34.479s] [ 60%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/tofsense_m_frame0_pixel__type_support.cpp.o[0m
+[34.580s] [ 60%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/iot_frame0__type_support.cpp.o[0m
+[34.681s] [ 61%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_c.dir/rosidl_typesupport_c/nlink_parser/msg/iot_frame0_node__type_support.cpp.o[0m
+[34.779s] [ 61%] [32m[1mLinking CXX shared library libnlink_parser__rosidl_typesupport_c.so[0m
+[34.799s] [ 61%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_aoa_nodeframe0__type_support.cpp.o[0m
+[34.899s] [ 61%] Built target nlink_parser__rosidl_typesupport_c
+[34.923s] [ 62%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[35.303s] [ 63%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_nodeframe6__type_support_c.cpp.o[0m
+[35.503s] [ 64%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_node4_anchor__type_support.cpp.o[0m
+[35.542s] [ 64%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_nodeframe4__type_support.cpp.o[0m
+[36.145s] [ 64%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_node4_tag__type_support.cpp.o[0m
+[36.385s] [ 64%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_tag__type_support_c.cpp.o[0m
+[36.674s] [ 64%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_nodeframe5__type_support.cpp.o[0m
+[36.866s] [ 64%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_node5__type_support.cpp.o[0m
+[37.521s] [ 64%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_tagframe0__type_support_c.cpp.o[0m
+[37.627s] [ 64%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/linktrack_node6__type_support.cpp.o[0m
+[37.705s] [ 64%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_anchorframe0__type_support.cpp.o[0m
+[37.886s] [ 65%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_nodeframe6__type_support.cpp.o[0m
+[38.338s] [ 66%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/tofsense_m_frame0__type_support.cpp.o[0m
+[38.524s] [ 66%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_node0__type_support.cpp.o[0m
+[38.641s] [ 67%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/tofsense_cascade__type_support_c.cpp.o[0m
+[39.073s] [ 67%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/tofsense_m_frame0_pixel__type_support.cpp.o[0m
+[39.141s] [ 67%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_tag__type_support.cpp.o[0m
+[39.299s] [ 68%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_node1__type_support.cpp.o[0m
+[39.658s] [ 68%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/tofsense_frame0__type_support_c.cpp.o[0m
+[39.816s] [ 68%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/iot_frame0__type_support.cpp.o[0m
+[40.003s] [ 68%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_node2__type_support.cpp.o[0m
+[40.269s] [ 68%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_tagframe0__type_support.cpp.o[0m
+[40.531s] [ 69%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nlink_parser/msg/iot_frame0_node__type_support.cpp.o[0m
+[40.695s] [ 69%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_aoa_node0__type_support_c.cpp.o[0m
+[40.717s] [ 69%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_nodeframe0__type_support.cpp.o[0m
+[41.299s] [ 69%] [32m[1mLinking CXX shared library libnlink_parser__rosidl_typesupport_cpp.so[0m
+[41.427s] [ 69%] Built target nlink_parser__rosidl_typesupport_cpp
+[41.444s] [ 69%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__type_support_c.cpp.o[0m
+[41.446s] [ 70%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/tofsense_cascade__type_support.cpp.o[0m
+[41.668s] [ 71%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_nodeframe1__type_support.cpp.o[0m
+[41.801s] [ 72%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_node4_anchor__type_support_c.cpp.o[0m
+[42.462s] [ 72%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_nodeframe2__type_support.cpp.o[0m
+[42.514s] [ 72%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_node4_tag__type_support_c.cpp.o[0m
+[42.579s] [ 72%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/tofsense_frame0__type_support.cpp.o[0m
+[42.847s] [ 72%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_nodeframe3__type_support.cpp.o[0m
+[43.284s] [ 72%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_aoa_node0__type_support.cpp.o[0m
+[43.582s] [ 72%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_node5__type_support_c.cpp.o[0m
+[43.602s] [ 72%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_nodeframe4__type_support.cpp.o[0m
+[43.671s] [ 73%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/linktrack_node6__type_support_c.cpp.o[0m
+[44.379s] [ 74%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_aoa_nodeframe0__type_support.cpp.o[0m
+[44.475s] [ 75%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_nodeframe5__type_support.cpp.o[0m
+[44.646s] [ 75%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/tofsense_m_frame0__type_support_c.cpp.o[0m
+[44.740s] [ 75%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_node4_anchor__type_support.cpp.o[0m
+[45.227s] [ 75%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_nodeframe6__type_support.cpp.o[0m
+[45.581s] [ 75%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_node4_tag__type_support.cpp.o[0m
+[45.665s] [ 75%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/tofsense_m_frame0_pixel__type_support_c.cpp.o[0m
+[45.779s] [ 75%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_node5__type_support.cpp.o[0m
+[46.130s] [ 75%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_tag__type_support.cpp.o[0m
+[46.707s] [ 76%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/iot_frame0__type_support_c.cpp.o[0m
+[46.795s] [ 77%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_tagframe0__type_support.cpp.o[0m
+[46.853s] [ 77%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/tofsense_cascade__type_support.cpp.o[0m
+[46.897s] [ 78%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/linktrack_node6__type_support.cpp.o[0m
+[47.566s] [ 78%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nlink_parser/msg/detail/iot_frame0_node__type_support_c.cpp.o[0m
+[47.675s] [ 78%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/tofsense_frame0__type_support.cpp.o[0m
+[47.828s] [ 78%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/tofsense_m_frame0__type_support.cpp.o[0m
+[48.089s] [ 78%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/tofsense_m_frame0_pixel__type_support.cpp.o[0m
+[48.415s] [ 79%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_aoa_node0__type_support.cpp.o[0m
+[48.630s] [ 79%] [32m[1mLinking CXX shared library libnlink_parser__rosidl_typesupport_fastrtps_c.so[0m
+[48.911s] [ 79%] Built target nlink_parser__rosidl_typesupport_fastrtps_c
+[48.936s] [ 79%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__type_support.cpp.o[0m
+[49.029s] [ 80%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/iot_frame0__type_support.cpp.o[0m
+[49.212s] [ 80%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_node4_anchor__type_support.cpp.o[0m
+[49.297s] [ 80%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nlink_parser/msg/detail/dds_fastrtps/iot_frame0_node__type_support.cpp.o[0m
+[49.746s] [ 80%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_node4_tag__type_support.cpp.o[0m
+[49.955s] [ 81%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_node5__type_support.cpp.o[0m
+[50.222s] [ 81%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/linktrack_node6__type_support.cpp.o[0m
+[50.425s] [ 81%] [32m[1mLinking CXX shared library libnlink_parser__rosidl_typesupport_fastrtps_cpp.so[0m
+[50.575s] [ 81%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/tofsense_m_frame0__type_support.cpp.o[0m
+[50.698s] [ 82%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/tofsense_m_frame0_pixel__type_support.cpp.o[0m
+[50.704s] [ 82%] Built target nlink_parser__rosidl_typesupport_fastrtps_cpp
+[50.727s] [ 82%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/iot_frame0__type_support.cpp.o[0m
+[51.112s] [ 82%] [32mBuilding CXX object CMakeFiles/nlink_parser__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nlink_parser/msg/detail/iot_frame0_node__type_support.cpp.o[0m
+[51.664s] [ 83%] [32m[1mLinking CXX shared library libnlink_parser__rosidl_typesupport_introspection_cpp.so[0m
+[51.851s] [ 83%] Built target nlink_parser__rosidl_typesupport_introspection_cpp
+[51.887s] [ 83%] Built target nlink_parser
+[51.928s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[51.928s] [ 83%] [32mBuilding CXX object CMakeFiles/linktrack_rviz_converter.dir/src/linktrack/main_rviz_converter.cpp.o[0m
+[51.928s] [ 83%] [32mBuilding CXX object CMakeFiles/tofsense.dir/src/tofsense/init.cpp.o[0m
+[51.930s] [ 83%] [32mBuilding CXX object CMakeFiles/linktrack.dir/src/linktrack/init.cpp.o[0m
+[57.064s] [ 83%] Built target nlink_parser__py
+[57.090s] [ 83%] [32mBuilding CXX object CMakeFiles/linktrack.dir/src/linktrack/main.cpp.o[0m
+[64.094s] [ 83%] [32mBuilding CXX object CMakeFiles/tofsense.dir/src/tofsense/main.cpp.o[0m
+[64.916s] [ 84%] [32mBuilding CXX object CMakeFiles/linktrack.dir/src/linktrack/protocols.cpp.o[0m
+[65.683s] [ 84%] [32mBuilding CXX object CMakeFiles/tofsensem.dir/src/tofsensem/init.cpp.o[0m
+[71.255s] [ 85%] [32m[1mLinking CXX executable tofsense[0m
+[71.985s] [ 85%] Built target tofsense
+[72.035s] [ 85%] [32mBuilding CXX object CMakeFiles/linktrack_aoa.dir/src/linktrack_aoa/init.cpp.o[0m
+[77.298s] [ 85%] [32mBuilding CXX object CMakeFiles/tofsensem.dir/src/tofsensem/main.cpp.o[0m
+[84.003s] [ 86%] [32m[1mLinking CXX executable tofsensem[0m
+[84.624s] [ 86%] Built target tofsensem
+[84.648s] [ 86%] [32mBuilding CXX object CMakeFiles/linktrack_aoa.dir/src/linktrack_aoa/main.cpp.o[0m
+[85.105s] [ 86%] [32m[1mLinking CXX executable linktrack[0m
+[87.005s] [ 86%] Built target linktrack
+[87.061s] [ 86%] [32mBuilding CXX object CMakeFiles/iot.dir/src/iot/init.cpp.o[0m
+[87.174s] [ 87%] [32m[1mLinking CXX executable linktrack_rviz_converter[0m
+[89.185s] [ 87%] Built target linktrack_rviz_converter
+[89.203s] [ 87%] [32mBuilding CXX object CMakeFiles/iot.dir/src/iot/main.cpp.o[0m
+[93.314s] [ 88%] [32mBuilding CXX object CMakeFiles/linktrack_aoa.dir/src/linktrack/protocols.cpp.o[0m
+[94.043s] [ 89%] [32mBuilding CXX object CMakeFiles/nlink_parser_test.dir/src/linktrack/init.cpp.o[0m
+[94.990s] [ 89%] [32m[1mLinking CXX executable linktrack_aoa[0m
+[95.870s] [ 89%] [32mBuilding CXX object CMakeFiles/nlink_parser_test.dir/src/linktrack/protocols.cpp.o[0m
+[96.144s] [ 89%] Built target linktrack_aoa
+[96.612s] [ 89%] [32mBuilding CXX object CMakeFiles/nlink_parser_test.dir/src/tofsense/init.cpp.o[0m
+[96.641s] [ 89%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_anchorframe0_s.c.o[0m
+[96.962s] [ 89%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_node0_s.c.o[0m
+[97.256s] [ 89%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_node1_s.c.o[0m
+[97.524s] [ 90%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_node2_s.c.o[0m
+[97.796s] [ 90%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_nodeframe0_s.c.o[0m
+[98.070s] [ 90%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_nodeframe1_s.c.o[0m
+[98.377s] [ 91%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_nodeframe2_s.c.o[0m
+[98.465s] [ 92%] [32m[1mLinking CXX executable iot[0m
+[98.921s] [ 92%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_nodeframe3_s.c.o[0m
+[99.100s] [ 92%] Built target iot
+[99.121s] [ 92%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_nodeframe4_s.c.o[0m
+[99.228s] [ 93%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_nodeframe5_s.c.o[0m
+[99.390s] [ 94%] [32mBuilding CXX object CMakeFiles/nlink_parser_test.dir/src/linktrack_aoa/init.cpp.o[0m
+[99.500s] [ 94%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_nodeframe6_s.c.o[0m
+[99.751s] [ 94%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_tag_s.c.o[0m
+[100.014s] [ 94%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_tagframe0_s.c.o[0m
+[100.353s] [ 95%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_tofsense_cascade_s.c.o[0m
+[100.634s] [ 95%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_tofsense_frame0_s.c.o[0m
+[100.940s] [ 95%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_aoa_node0_s.c.o[0m
+[101.248s] [ 96%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_aoa_nodeframe0_s.c.o[0m
+[101.529s] [ 96%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_node4_anchor_s.c.o[0m
+[101.781s] [ 96%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_node4_tag_s.c.o[0m
+[102.058s] [ 97%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_node5_s.c.o[0m
+[102.356s] [ 97%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_linktrack_node6_s.c.o[0m
+[102.642s] [ 97%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_tofsense_m_frame0_s.c.o[0m
+[102.904s] [ 97%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_tofsense_m_frame0_pixel_s.c.o[0m
+[103.162s] [ 98%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_iot_frame0_s.c.o[0m
+[103.433s] [ 98%] [32mBuilding C object CMakeFiles/nlink_parser__rosidl_generator_py.dir/rosidl_generator_py/nlink_parser/msg/_iot_frame0_node_s.c.o[0m
+[103.702s] [ 98%] [32m[1mLinking C shared library libnlink_parser__rosidl_generator_py.so[0m
+[103.837s] [ 98%] Built target nlink_parser__rosidl_generator_py
+[103.884s] [ 99%] [32mBuilding C object CMakeFiles/nlink_parser_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/nlink_parser/_nlink_parser_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[104.268s] [ 99%] [32m[1mLinking C shared module rosidl_generator_py/nlink_parser/nlink_parser_s__rosidl_typesupport_fastrtps_c.so[0m
+[104.338s] [ 99%] Built target nlink_parser_s__rosidl_typesupport_fastrtps_c
+[104.384s] [ 99%] [32mBuilding C object CMakeFiles/nlink_parser_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/nlink_parser/_nlink_parser_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[104.764s] [ 99%] [32m[1mLinking C shared module rosidl_generator_py/nlink_parser/nlink_parser_s__rosidl_typesupport_introspection_c.so[0m
+[104.834s] [ 99%] Built target nlink_parser_s__rosidl_typesupport_introspection_c
+[104.882s] [ 99%] [32mBuilding C object CMakeFiles/nlink_parser_s__rosidl_typesupport_c.dir/rosidl_generator_py/nlink_parser/_nlink_parser_s.ep.rosidl_typesupport_c.c.o[0m
+[105.254s] [ 99%] [32m[1mLinking C shared module rosidl_generator_py/nlink_parser/nlink_parser_s__rosidl_typesupport_c.so[0m
+[105.325s] [ 99%] Built target nlink_parser_s__rosidl_typesupport_c
+[105.345s] [ 99%] [32mBuilding CXX object CMakeFiles/nlink_parser_test.dir/src/tofsensem/init.cpp.o[0m
+[109.142s] [ 99%] [32mBuilding CXX object CMakeFiles/nlink_parser_test.dir/src/iot/init.cpp.o[0m
+[116.688s] [100%] [32mBuilding CXX object CMakeFiles/nlink_parser_test.dir/test/test_nlink_parser.cpp.o[0m
+[122.521s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/test/test_nlink_parser.cpp:[m[K In member function ‘[01m[Kvirtual void NLinkParser_linktrack_Test::[01;32m[KTestBody[m[K()[m[K’:
+[122.521s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/test/test_nlink_parser.cpp:299:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<nlink_parser::msg::LinktrackNode4Anchor_<std::allocator<void> >, std::allocator<nlink_parser::msg::LinktrackNode4Anchor_<std::allocator<void> > > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[122.521s]   299 |       for (int i = 0; [01;35m[Ki < tag.anchors.size()[m[K; ++i) {
+[122.521s]       |                       [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+[122.523s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/test/test_nlink_parser.cpp:316:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<nlink_parser::msg::LinktrackNode4Anchor_<std::allocator<void> >, std::allocator<nlink_parser::msg::LinktrackNode4Anchor_<std::allocator<void> > > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[122.523s]   316 |       for (int i = 0; [01;35m[Ki < tag.anchors.size()[m[K; ++i) {
+[122.523s]       |                       [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+[122.537s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/test/test_nlink_parser.cpp:[m[K In member function ‘[01m[Kvirtual void NLinkParser_tofsensem_Test::[01;32m[KTestBody[m[K()[m[K’:
+[122.537s] [01m[K/home/safmc/safmc_hawkbyte/nooploop_ws/src/nlink_parser/test/test_nlink_parser.cpp:436:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<nlink_parser::msg::TofsenseMFrame0Pixel_<std::allocator<void> >, std::allocator<nlink_parser::msg::TofsenseMFrame0Pixel_<std::allocator<void> > > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[122.537s]   436 |   for (int i = 0; [01;35m[Ki < msg.pixels.size()[m[K; ++i) {
+[122.538s]       |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[126.075s] [100%] [32m[1mLinking CXX executable nlink_parser_test[0m
+[128.052s] [100%] Built target nlink_parser_test
+[128.078s] Invoked command in '/home/safmc/safmc_hawkbyte/build/nlink_parser' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/safmc/safmc_hawkbyte/build/nlink_parser -- -j4 -l4
+[128.080s] Invoking command in '/home/safmc/safmc_hawkbyte/build/nlink_parser': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/safmc/safmc_hawkbyte/build/nlink_parser
+[128.095s] -- Install configuration: ""
+[128.096s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/ament_index/resource_index/rosidl_interfaces/nlink_parser
+[128.096s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackAnchorframe0.json
+[128.096s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode0.json
+[128.096s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode1.json
+[128.096s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode2.json
+[128.096s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe0.json
+[128.097s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe1.json
+[128.097s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe2.json
+[128.097s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe3.json
+[128.097s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe4.json
+[128.097s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe5.json
+[128.097s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe6.json
+[128.098s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackTag.json
+[128.098s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackTagframe0.json
+[128.098s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseCascade.json
+[128.098s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseFrame0.json
+[128.098s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackAoaNode0.json
+[128.098s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackAoaNodeframe0.json
+[128.099s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode4Anchor.json
+[128.099s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode4Tag.json
+[128.099s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode5.json
+[128.099s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode6.json
+[128.099s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseMFrame0.json
+[128.099s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseMFrame0Pixel.json
+[128.100s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/IotFrame0.json
+[128.100s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/IotFrame0Node.json
+[128.100s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser
+[128.100s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg
+[128.100s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe2.h
+[128.100s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/tofsense_m_frame0.h
+[128.101s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node5.h
+[128.101s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe4.h
+[128.101s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/tofsense_frame0.h
+[128.101s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_tagframe0.h
+[128.101s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node4_anchor.h
+[128.101s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node1.h
+[128.101s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node2.h
+[128.101s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/iot_frame0_node.h
+[128.102s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_tag.h
+[128.102s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe3.h
+[128.102s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_aoa_nodeframe0.h
+[128.102s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe5.h
+[128.102s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/iot_frame0.h
+[128.102s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node4_tag.h
+[128.102s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_anchorframe0.h
+[128.102s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/tofsense_cascade.h
+[128.103s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/rosidl_generator_c__visibility_control.h
+[128.103s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail
+[128.103s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__functions.h
+[128.103s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__type_support.h
+[128.103s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__type_support.h
+[128.103s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__functions.c
+[128.104s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__functions.c
+[128.104s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__functions.h
+[128.104s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__type_support.h
+[128.104s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__description.c
+[128.104s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__type_support.h
+[128.104s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__type_support.h
+[128.104s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__description.c
+[128.104s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__description.c
+[128.105s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__struct.h
+[128.105s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__description.c
+[128.105s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__type_support.c
+[128.105s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__type_support.h
+[128.105s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__functions.h
+[128.105s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__description.c
+[128.105s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__type_support.c
+[128.106s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__functions.h
+[128.106s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__description.c
+[128.106s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__type_support.c
+[128.106s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__type_support.c
+[128.106s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__description.c
+[128.106s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__functions.c
+[128.106s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__description.c
+[128.106s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__type_support.c
+[128.107s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__struct.h
+[128.107s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__description.c
+[128.107s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__description.c
+[128.107s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__type_support.h
+[128.107s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__functions.c
+[128.107s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__type_support.c
+[128.107s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__functions.h
+[128.108s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__struct.h
+[128.108s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__struct.h
+[128.108s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__functions.c
+[128.108s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__type_support.c
+[128.108s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__type_support.h
+[128.108s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__description.c
+[128.108s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__struct.h
+[128.108s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__functions.c
+[128.109s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__functions.h
+[128.109s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__functions.c
+[128.109s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__description.c
+[128.109s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__struct.h
+[128.109s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__type_support.h
+[128.109s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__description.c
+[128.109s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__type_support.c
+[128.110s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__struct.h
+[128.110s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__type_support.h
+[128.110s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__type_support.h
+[128.110s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__struct.h
+[128.110s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__type_support.h
+[128.110s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__functions.c
+[128.110s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__struct.h
+[128.110s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__functions.c
+[128.111s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__type_support.c
+[128.111s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__description.c
+[128.111s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__functions.c
+[128.111s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__functions.c
+[128.111s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__functions.h
+[128.112s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__functions.h
+[128.112s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__type_support.h
+[128.112s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__description.c
+[128.112s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__description.c
+[128.112s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__functions.h
+[128.112s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__type_support.h
+[128.113s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__functions.h
+[128.113s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__functions.h
+[128.113s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__functions.h
+[128.113s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__type_support.c
+[128.113s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__struct.h
+[128.113s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__description.c
+[128.114s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__type_support.c
+[128.114s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__functions.h
+[128.114s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__functions.c
+[128.114s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__description.c
+[128.114s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__functions.c
+[128.115s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__struct.h
+[128.115s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__type_support.c
+[128.115s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__type_support.h
+[128.115s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__description.c
+[128.115s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__struct.h
+[128.115s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__functions.h
+[128.116s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__type_support.c
+[128.116s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__functions.c
+[128.116s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__functions.h
+[128.116s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__description.c
+[128.116s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__description.c
+[128.117s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__type_support.c
+[128.117s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__functions.h
+[128.117s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__functions.c
+[128.117s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__struct.h
+[128.117s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__type_support.h
+[128.117s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__functions.c
+[128.118s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__functions.h
+[128.118s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__type_support.h
+[128.118s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__functions.h
+[128.118s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__functions.h
+[128.118s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__struct.h
+[128.119s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__functions.h
+[128.119s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__struct.h
+[128.119s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__functions.h
+[128.119s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__struct.h
+[128.119s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__type_support.c
+[128.120s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__type_support.c
+[128.120s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__type_support.c
+[128.120s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__functions.c
+[128.120s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__struct.h
+[128.120s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__struct.h
+[128.121s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__struct.h
+[128.121s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__description.c
+[128.121s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__functions.c
+[128.121s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__description.c
+[128.121s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__type_support.c
+[128.121s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__functions.c
+[128.122s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__description.c
+[128.122s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__type_support.h
+[128.122s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__struct.h
+[128.122s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__functions.c
+[128.122s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__type_support.c
+[128.123s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__type_support.h
+[128.123s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__type_support.c
+[128.123s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__type_support.h
+[128.123s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__functions.h
+[128.124s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__type_support.c
+[128.124s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__functions.h
+[128.124s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__functions.c
+[128.124s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__struct.h
+[128.124s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__struct.h
+[128.124s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__struct.h
+[128.125s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__functions.h
+[128.125s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__functions.h
+[128.125s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__functions.c
+[128.125s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__struct.h
+[128.126s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__type_support.h
+[128.126s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__type_support.h
+[128.126s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__type_support.c
+[128.126s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__struct.h
+[128.126s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__type_support.c
+[128.127s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__type_support.c
+[128.127s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__functions.c
+[128.127s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__functions.c
+[128.128s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__type_support.c
+[128.128s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__type_support.h
+[128.128s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__type_support.h
+[128.129s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__type_support.h
+[128.129s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__functions.c
+[128.129s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__description.c
+[128.129s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node0.h
+[128.130s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node6.h
+[128.130s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe0.h
+[128.130s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_aoa_node0.h
+[128.130s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe6.h
+[128.130s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/tofsense_m_frame0_pixel.h
+[128.131s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe1.h
+[128.131s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/environment/library_path.sh
+[128.131s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/environment/library_path.dsv
+[128.132s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_generator_c.so
+[128.134s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_generator_c.so" to ""
+[128.134s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser
+[128.134s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg
+[128.134s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[128.134s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail
+[128.135s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__rosidl_typesupport_fastrtps_c.h
+[128.135s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__rosidl_typesupport_fastrtps_c.h
+[128.135s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__rosidl_typesupport_fastrtps_c.h
+[128.135s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__rosidl_typesupport_fastrtps_c.h
+[128.135s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__rosidl_typesupport_fastrtps_c.h
+[128.136s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__rosidl_typesupport_fastrtps_c.h
+[128.136s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__rosidl_typesupport_fastrtps_c.h
+[128.136s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__rosidl_typesupport_fastrtps_c.h
+[128.136s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__rosidl_typesupport_fastrtps_c.h
+[128.136s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__rosidl_typesupport_fastrtps_c.h
+[128.136s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__rosidl_typesupport_fastrtps_c.h
+[128.137s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__rosidl_typesupport_fastrtps_c.h
+[128.137s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__rosidl_typesupport_fastrtps_c.h
+[128.137s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__rosidl_typesupport_fastrtps_c.h
+[128.137s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__rosidl_typesupport_fastrtps_c.h
+[128.137s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__rosidl_typesupport_fastrtps_c.h
+[128.137s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__rosidl_typesupport_fastrtps_c.h
+[128.137s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__rosidl_typesupport_fastrtps_c.h
+[128.137s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__rosidl_typesupport_fastrtps_c.h
+[128.138s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__rosidl_typesupport_fastrtps_c.h
+[128.138s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__rosidl_typesupport_fastrtps_c.h
+[128.138s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__rosidl_typesupport_fastrtps_c.h
+[128.138s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__rosidl_typesupport_fastrtps_c.h
+[128.138s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__rosidl_typesupport_fastrtps_c.h
+[128.138s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__rosidl_typesupport_fastrtps_c.h
+[128.138s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_fastrtps_c.so
+[128.140s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_fastrtps_c.so" to ""
+[128.140s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser
+[128.140s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg
+[128.140s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_anchorframe0.hpp
+[128.140s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe4.hpp
+[128.140s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/tofsense_cascade.hpp
+[128.140s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node5.hpp
+[128.141s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe5.hpp
+[128.141s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_aoa_node0.hpp
+[128.141s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node6.hpp
+[128.141s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/iot_frame0_node.hpp
+[128.141s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/rosidl_generator_cpp__visibility_control.hpp
+[128.141s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe6.hpp
+[128.141s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node4_anchor.hpp
+[128.141s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_aoa_nodeframe0.hpp
+[128.142s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_tag.hpp
+[128.142s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe2.hpp
+[128.142s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/tofsense_m_frame0.hpp
+[128.142s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe0.hpp
+[128.142s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node1.hpp
+[128.142s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail
+[128.142s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__type_support.hpp
+[128.143s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__type_support.hpp
+[128.143s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__builder.hpp
+[128.143s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__type_support.hpp
+[128.143s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__builder.hpp
+[128.143s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__builder.hpp
+[128.143s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__struct.hpp
+[128.143s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__struct.hpp
+[128.144s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__traits.hpp
+[128.144s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__traits.hpp
+[128.144s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__traits.hpp
+[128.144s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__traits.hpp
+[128.144s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__struct.hpp
+[128.144s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__struct.hpp
+[128.144s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__builder.hpp
+[128.145s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__traits.hpp
+[128.145s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__type_support.hpp
+[128.145s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__traits.hpp
+[128.145s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__struct.hpp
+[128.145s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__struct.hpp
+[128.145s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__traits.hpp
+[128.146s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__type_support.hpp
+[128.146s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__builder.hpp
+[128.146s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__struct.hpp
+[128.146s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__struct.hpp
+[128.146s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__struct.hpp
+[128.146s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__traits.hpp
+[128.146s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__type_support.hpp
+[128.147s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__type_support.hpp
+[128.147s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__type_support.hpp
+[128.147s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__builder.hpp
+[128.147s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__traits.hpp
+[128.147s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__struct.hpp
+[128.147s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__type_support.hpp
+[128.147s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__struct.hpp
+[128.148s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__struct.hpp
+[128.148s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__traits.hpp
+[128.148s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__builder.hpp
+[128.148s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__type_support.hpp
+[128.148s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__traits.hpp
+[128.148s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__type_support.hpp
+[128.149s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__struct.hpp
+[128.149s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__type_support.hpp
+[128.149s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__type_support.hpp
+[128.149s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__traits.hpp
+[128.149s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__struct.hpp
+[128.149s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__traits.hpp
+[128.150s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__traits.hpp
+[128.150s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__struct.hpp
+[128.150s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__builder.hpp
+[128.150s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__traits.hpp
+[128.150s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__struct.hpp
+[128.150s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__struct.hpp
+[128.150s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__struct.hpp
+[128.151s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__type_support.hpp
+[128.151s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__builder.hpp
+[128.151s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__builder.hpp
+[128.151s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__traits.hpp
+[128.151s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__struct.hpp
+[128.151s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__builder.hpp
+[128.151s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__type_support.hpp
+[128.152s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__traits.hpp
+[128.152s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__type_support.hpp
+[128.152s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__struct.hpp
+[128.152s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__builder.hpp
+[128.152s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__builder.hpp
+[128.152s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__type_support.hpp
+[128.153s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__traits.hpp
+[128.153s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__type_support.hpp
+[128.153s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__type_support.hpp
+[128.153s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__builder.hpp
+[128.153s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__struct.hpp
+[128.153s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__traits.hpp
+[128.154s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__traits.hpp
+[128.154s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__builder.hpp
+[128.154s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__builder.hpp
+[128.154s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__builder.hpp
+[128.154s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__type_support.hpp
+[128.154s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__builder.hpp
+[128.154s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__traits.hpp
+[128.155s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__type_support.hpp
+[128.155s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__builder.hpp
+[128.155s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__builder.hpp
+[128.155s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__traits.hpp
+[128.155s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__traits.hpp
+[128.155s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__struct.hpp
+[128.156s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__builder.hpp
+[128.156s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__struct.hpp
+[128.156s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__struct.hpp
+[128.156s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__builder.hpp
+[128.156s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__builder.hpp
+[128.156s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__traits.hpp
+[128.156s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__builder.hpp
+[128.157s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__type_support.hpp
+[128.157s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__struct.hpp
+[128.157s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__builder.hpp
+[128.157s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__type_support.hpp
+[128.157s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__type_support.hpp
+[128.157s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__type_support.hpp
+[128.158s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__traits.hpp
+[128.158s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/iot_frame0.hpp
+[128.158s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node4_tag.hpp
+[128.158s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe3.hpp
+[128.158s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node2.hpp
+[128.158s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_node0.hpp
+[128.158s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/tofsense_frame0.hpp
+[128.159s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_tagframe0.hpp
+[128.159s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/linktrack_nodeframe1.hpp
+[128.159s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/tofsense_m_frame0_pixel.hpp
+[128.159s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser
+[128.159s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg
+[128.159s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[128.160s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail
+[128.160s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__rosidl_typesupport_fastrtps_cpp.hpp
+[128.160s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__rosidl_typesupport_fastrtps_cpp.hpp
+[128.160s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__rosidl_typesupport_fastrtps_cpp.hpp
+[128.160s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__rosidl_typesupport_fastrtps_cpp.hpp
+[128.160s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__rosidl_typesupport_fastrtps_cpp.hpp
+[128.160s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__rosidl_typesupport_fastrtps_cpp.hpp
+[128.160s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__rosidl_typesupport_fastrtps_cpp.hpp
+[128.161s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__rosidl_typesupport_fastrtps_cpp.hpp
+[128.161s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__rosidl_typesupport_fastrtps_cpp.hpp
+[128.161s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__rosidl_typesupport_fastrtps_cpp.hpp
+[128.161s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__rosidl_typesupport_fastrtps_cpp.hpp
+[128.161s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__rosidl_typesupport_fastrtps_cpp.hpp
+[128.161s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__rosidl_typesupport_fastrtps_cpp.hpp
+[128.162s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__rosidl_typesupport_fastrtps_cpp.hpp
+[128.162s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__rosidl_typesupport_fastrtps_cpp.hpp
+[128.162s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__rosidl_typesupport_fastrtps_cpp.hpp
+[128.162s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__rosidl_typesupport_fastrtps_cpp.hpp
+[128.162s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__rosidl_typesupport_fastrtps_cpp.hpp
+[128.162s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__rosidl_typesupport_fastrtps_cpp.hpp
+[128.163s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__rosidl_typesupport_fastrtps_cpp.hpp
+[128.163s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__rosidl_typesupport_fastrtps_cpp.hpp
+[128.163s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/dds_fastrtps
+[128.163s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__rosidl_typesupport_fastrtps_cpp.hpp
+[128.163s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__rosidl_typesupport_fastrtps_cpp.hpp
+[128.163s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__rosidl_typesupport_fastrtps_cpp.hpp
+[128.164s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__rosidl_typesupport_fastrtps_cpp.hpp
+[128.164s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_fastrtps_cpp.so
+[128.166s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_fastrtps_cpp.so" to ""
+[128.167s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser
+[128.167s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg
+[128.167s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[128.167s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail
+[128.167s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__rosidl_typesupport_introspection_c.h
+[128.167s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__rosidl_typesupport_introspection_c.h
+[128.167s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__rosidl_typesupport_introspection_c.h
+[128.167s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__type_support.c
+[128.167s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__rosidl_typesupport_introspection_c.h
+[128.168s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__type_support.c
+[128.168s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__type_support.c
+[128.168s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__type_support.c
+[128.168s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__rosidl_typesupport_introspection_c.h
+[128.168s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__type_support.c
+[128.168s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__rosidl_typesupport_introspection_c.h
+[128.168s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__type_support.c
+[128.168s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__rosidl_typesupport_introspection_c.h
+[128.168s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__rosidl_typesupport_introspection_c.h
+[128.169s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__type_support.c
+[128.169s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__rosidl_typesupport_introspection_c.h
+[128.169s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__type_support.c
+[128.169s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__rosidl_typesupport_introspection_c.h
+[128.169s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__rosidl_typesupport_introspection_c.h
+[128.169s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__type_support.c
+[128.169s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__rosidl_typesupport_introspection_c.h
+[128.170s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__type_support.c
+[128.170s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__type_support.c
+[128.170s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__rosidl_typesupport_introspection_c.h
+[128.170s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__rosidl_typesupport_introspection_c.h
+[128.170s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__type_support.c
+[128.170s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__rosidl_typesupport_introspection_c.h
+[128.171s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__type_support.c
+[128.171s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__rosidl_typesupport_introspection_c.h
+[128.171s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__type_support.c
+[128.171s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__rosidl_typesupport_introspection_c.h
+[128.171s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__rosidl_typesupport_introspection_c.h
+[128.171s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__type_support.c
+[128.172s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__type_support.c
+[128.172s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__type_support.c
+[128.172s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__type_support.c
+[128.172s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__rosidl_typesupport_introspection_c.h
+[128.172s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__rosidl_typesupport_introspection_c.h
+[128.172s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__type_support.c
+[128.173s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__rosidl_typesupport_introspection_c.h
+[128.173s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__type_support.c
+[128.173s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__type_support.c
+[128.173s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__rosidl_typesupport_introspection_c.h
+[128.173s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__rosidl_typesupport_introspection_c.h
+[128.173s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__type_support.c
+[128.174s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__type_support.c
+[128.174s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__type_support.c
+[128.174s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__rosidl_typesupport_introspection_c.h
+[128.174s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__type_support.c
+[128.174s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__rosidl_typesupport_introspection_c.h
+[128.175s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_introspection_c.so
+[128.176s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_introspection_c.so" to ""
+[128.176s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_c.so
+[128.177s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_c.so" to ""
+[128.177s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser
+[128.177s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg
+[128.177s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail
+[128.177s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__rosidl_typesupport_introspection_cpp.hpp
+[128.178s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__rosidl_typesupport_introspection_cpp.hpp
+[128.178s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__type_support.cpp
+[128.178s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__rosidl_typesupport_introspection_cpp.hpp
+[128.178s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__type_support.cpp
+[128.178s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__type_support.cpp
+[128.178s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__type_support.cpp
+[128.178s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_node0__rosidl_typesupport_introspection_cpp.hpp
+[128.179s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__rosidl_typesupport_introspection_cpp.hpp
+[128.179s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__type_support.cpp
+[128.179s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node1__rosidl_typesupport_introspection_cpp.hpp
+[128.179s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__type_support.cpp
+[128.179s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__type_support.cpp
+[128.179s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__rosidl_typesupport_introspection_cpp.hpp
+[128.179s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0_node__type_support.cpp
+[128.180s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tag__rosidl_typesupport_introspection_cpp.hpp
+[128.180s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__type_support.cpp
+[128.180s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe6__type_support.cpp
+[128.180s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__type_support.cpp
+[128.180s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_frame0__rosidl_typesupport_introspection_cpp.hpp
+[128.180s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__type_support.cpp
+[128.180s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__rosidl_typesupport_introspection_cpp.hpp
+[128.181s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node6__type_support.cpp
+[128.181s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__rosidl_typesupport_introspection_cpp.hpp
+[128.181s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__rosidl_typesupport_introspection_cpp.hpp
+[128.181s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__rosidl_typesupport_introspection_cpp.hpp
+[128.181s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__type_support.cpp
+[128.181s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__rosidl_typesupport_introspection_cpp.hpp
+[128.182s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe5__rosidl_typesupport_introspection_cpp.hpp
+[128.182s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__type_support.cpp
+[128.182s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe1__type_support.cpp
+[128.182s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0_pixel__rosidl_typesupport_introspection_cpp.hpp
+[128.182s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__rosidl_typesupport_introspection_cpp.hpp
+[128.182s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node2__rosidl_typesupport_introspection_cpp.hpp
+[128.183s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_anchorframe0__type_support.cpp
+[128.183s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe2__rosidl_typesupport_introspection_cpp.hpp
+[128.183s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__type_support.cpp
+[128.183s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_anchor__type_support.cpp
+[128.184s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node0__rosidl_typesupport_introspection_cpp.hpp
+[128.184s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__type_support.cpp
+[128.184s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/iot_frame0__rosidl_typesupport_introspection_cpp.hpp
+[128.184s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_cascade__type_support.cpp
+[128.184s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe0__rosidl_typesupport_introspection_cpp.hpp
+[128.184s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node5__type_support.cpp
+[128.185s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_aoa_nodeframe0__rosidl_typesupport_introspection_cpp.hpp
+[128.185s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_node4_tag__rosidl_typesupport_introspection_cpp.hpp
+[128.185s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe3__type_support.cpp
+[128.185s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/tofsense_m_frame0__type_support.cpp
+[128.185s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_nodeframe4__rosidl_typesupport_introspection_cpp.hpp
+[128.185s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/nlink_parser/nlink_parser/msg/detail/linktrack_tagframe0__type_support.cpp
+[128.186s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_introspection_cpp.so
+[128.187s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_introspection_cpp.so" to ""
+[128.188s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_cpp.so
+[128.188s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_typesupport_cpp.so" to ""
+[128.189s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/environment/pythonpath.sh
+[128.189s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/environment/pythonpath.dsv
+[128.189s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser-2.1.0-py3.12.egg-info
+[128.189s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser-2.1.0-py3.12.egg-info/top_level.txt
+[128.189s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser-2.1.0-py3.12.egg-info/PKG-INFO
+[128.190s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser-2.1.0-py3.12.egg-info/SOURCES.txt
+[128.190s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser-2.1.0-py3.12.egg-info/dependency_links.txt
+[128.190s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser
+[128.190s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/_nlink_parser_s.ep.rosidl_typesupport_fastrtps_c.c
+[128.191s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/nlink_parser_s__rosidl_typesupport_fastrtps_c.so
+[128.191s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg
+[128.191s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe1_s.c
+[128.191s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node1.py
+[128.191s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe6.py
+[128.191s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node1_s.c
+[128.192s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node5_s.c
+[128.192s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node4_tag.py
+[128.192s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_aoa_nodeframe0.py
+[128.192s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe5.py
+[128.192s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe4.py
+[128.192s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe3_s.c
+[128.192s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe3.py
+[128.193s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_tagframe0_s.c
+[128.193s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/__init__.py
+[128.193s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node0_s.c
+[128.193s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_aoa_node0_s.c
+[128.193s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_aoa_nodeframe0_s.c
+[128.193s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_aoa_node0.py
+[128.194s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe2.py
+[128.194s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe0.py
+[128.194s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe6_s.c
+[128.194s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_m_frame0_pixel.py
+[128.194s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe4_s.c
+[128.194s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node4_anchor.py
+[128.194s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_frame0_s.c
+[128.195s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_tag_s.c
+[128.195s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_m_frame0_pixel_s.c
+[128.195s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe2_s.c
+[128.195s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_iot_frame0_node.py
+[128.195s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_tagframe0.py
+[128.195s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node5.py
+[128.196s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_tag.py
+[128.196s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_frame0.py
+[128.196s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node6.py
+[128.196s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_m_frame0.py
+[128.196s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node0.py
+[128.196s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node4_anchor_s.c
+[128.197s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_anchorframe0.py
+[128.197s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node6_s.c
+[128.197s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_iot_frame0.py
+[128.197s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_iot_frame0_s.c
+[128.197s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_iot_frame0_node_s.c
+[128.197s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_anchorframe0_s.c
+[128.197s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node2_s.c
+[128.198s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_cascade.py
+[128.198s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node2.py
+[128.198s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_cascade_s.c
+[128.198s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe1.py
+[128.198s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_m_frame0_s.c
+[128.198s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe0_s.c
+[128.199s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node4_tag_s.c
+[128.199s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe5_s.c
+[128.199s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/nlink_parser_s__rosidl_typesupport_c.so
+[128.199s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/__init__.py
+[128.199s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/_nlink_parser_s.ep.rosidl_typesupport_introspection_c.c
+[128.200s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/nlink_parser_s__rosidl_typesupport_introspection_c.so
+[128.200s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/_nlink_parser_s.ep.rosidl_typesupport_c.c
+[128.326s] Listing '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser'...
+[128.327s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/__init__.py'...
+[128.327s] Listing '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg'...
+[128.327s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/__init__.py'...
+[128.327s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_iot_frame0.py'...
+[128.327s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_iot_frame0_node.py'...
+[128.327s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_anchorframe0.py'...
+[128.327s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_aoa_node0.py'...
+[128.328s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_aoa_nodeframe0.py'...
+[128.328s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node0.py'...
+[128.328s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node1.py'...
+[128.328s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node2.py'...
+[128.328s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node4_anchor.py'...
+[128.328s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node4_tag.py'...
+[128.328s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node5.py'...
+[128.328s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_node6.py'...
+[128.329s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe0.py'...
+[128.329s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe1.py'...
+[128.329s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe2.py'...
+[128.329s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe3.py'...
+[128.329s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe4.py'...
+[128.329s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe5.py'...
+[128.330s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_nodeframe6.py'...
+[128.330s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_tag.py'...
+[128.330s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_linktrack_tagframe0.py'...
+[128.330s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_cascade.py'...
+[128.330s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_frame0.py'...
+[128.330s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_m_frame0.py'...
+[128.331s] Compiling '/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/msg/_tofsense_m_frame0_pixel.py'...
+[128.340s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/nlink_parser_s__rosidl_typesupport_fastrtps_c.so
+[128.341s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/nlink_parser_s__rosidl_typesupport_fastrtps_c.so" to ""
+[128.342s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/nlink_parser_s__rosidl_typesupport_introspection_c.so
+[128.343s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/nlink_parser_s__rosidl_typesupport_introspection_c.so" to ""
+[128.343s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/nlink_parser_s__rosidl_typesupport_c.so
+[128.344s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/python3.12/site-packages/nlink_parser/nlink_parser_s__rosidl_typesupport_c.so" to ""
+[128.344s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_generator_py.so
+[128.345s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnlink_parser__rosidl_generator_py.so" to ""
+[128.347s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackAnchorframe0.idl
+[128.347s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode0.idl
+[128.347s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode1.idl
+[128.347s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode2.idl
+[128.347s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe0.idl
+[128.348s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe1.idl
+[128.348s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe2.idl
+[128.348s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe3.idl
+[128.348s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe4.idl
+[128.348s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe5.idl
+[128.349s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe6.idl
+[128.349s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackTag.idl
+[128.349s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackTagframe0.idl
+[128.349s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseCascade.idl
+[128.350s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseFrame0.idl
+[128.350s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackAoaNode0.idl
+[128.350s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackAoaNodeframe0.idl
+[128.350s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode4Anchor.idl
+[128.351s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode4Tag.idl
+[128.351s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode5.idl
+[128.351s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode6.idl
+[128.352s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseMFrame0.idl
+[128.352s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseMFrame0Pixel.idl
+[128.352s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/IotFrame0.idl
+[128.352s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/IotFrame0Node.idl
+[128.353s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackAnchorframe0.msg
+[128.353s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode0.msg
+[128.353s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode1.msg
+[128.354s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode2.msg
+[128.354s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe0.msg
+[128.354s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe1.msg
+[128.354s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe2.msg
+[128.355s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe3.msg
+[128.355s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe4.msg
+[128.355s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe5.msg
+[128.355s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNodeframe6.msg
+[128.356s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackTag.msg
+[128.357s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackTagframe0.msg
+[128.357s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseCascade.msg
+[128.357s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseFrame0.msg
+[128.357s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackAoaNode0.msg
+[128.357s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackAoaNodeframe0.msg
+[128.358s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode4Anchor.msg
+[128.358s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode4Tag.msg
+[128.358s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode5.msg
+[128.359s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/LinktrackNode6.msg
+[128.359s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseMFrame0.msg
+[128.359s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/TofsenseMFrame0Pixel.msg
+[128.359s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/IotFrame0.msg
+[128.360s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/msg/IotFrame0Node.msg
+[128.360s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnutils.so
+[128.361s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libnutils.so" to ""
+[128.361s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/linktrack
+[128.379s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/linktrack" to ""
+[128.382s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/linktrack_rviz_converter
+[128.405s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/linktrack_rviz_converter" to ""
+[128.405s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/tofsense
+[128.409s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/tofsense" to ""
+[128.409s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/tofsensem
+[128.412s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/tofsensem" to ""
+[128.412s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/linktrack_aoa
+[128.423s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/linktrack_aoa" to ""
+[128.424s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/iot
+[128.426s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/nlink_parser/iot" to ""
+[128.426s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/launch
+[128.426s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/launch/iot.launch.py
+[128.426s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/launch/tofsensem.launch.py
+[128.427s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/launch/linktrack_aoa.launch.py
+[128.427s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/launch/linktrack_rviz.launch.py
+[128.427s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/launch/tofsense.launch.py
+[128.427s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/launch/linktrack.launch.py
+[128.427s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/rviz
+[128.427s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/rviz/linktrack.rviz
+[128.428s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/ament_index/resource_index/package_run_dependencies/nlink_parser
+[128.428s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/ament_index/resource_index/parent_prefix_path/nlink_parser
+[128.428s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/environment/ament_prefix_path.sh
+[128.429s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/environment/ament_prefix_path.dsv
+[128.429s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/environment/path.sh
+[128.429s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/environment/path.dsv
+[128.430s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/local_setup.bash
+[128.430s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/local_setup.sh
+[128.430s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/local_setup.zsh
+[128.431s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/local_setup.dsv
+[128.431s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/package.dsv
+[128.431s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/ament_index/resource_index/packages/nlink_parser
+[128.432s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/export_nlink_parser__rosidl_generator_cExport.cmake
+[128.432s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/export_nlink_parser__rosidl_generator_cExport-noconfig.cmake
+[128.432s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/export_nlink_parser__rosidl_typesupport_fastrtps_cExport.cmake
+[128.432s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/export_nlink_parser__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[128.433s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/export_nlink_parser__rosidl_generator_cppExport.cmake
+[128.433s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/export_nlink_parser__rosidl_typesupport_fastrtps_cppExport.cmake
+[128.433s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/export_nlink_parser__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[128.434s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/nlink_parser__rosidl_typesupport_introspection_cExport.cmake
+[128.434s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/nlink_parser__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[128.434s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/nlink_parser__rosidl_typesupport_cExport.cmake
+[128.434s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/nlink_parser__rosidl_typesupport_cExport-noconfig.cmake
+[128.435s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/nlink_parser__rosidl_typesupport_introspection_cppExport.cmake
+[128.435s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/nlink_parser__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[128.435s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/nlink_parser__rosidl_typesupport_cppExport.cmake
+[128.436s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/nlink_parser__rosidl_typesupport_cppExport-noconfig.cmake
+[128.436s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/export_nlink_parser__rosidl_generator_pyExport.cmake
+[128.436s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/export_nlink_parser__rosidl_generator_pyExport-noconfig.cmake
+[128.437s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/rosidl_cmake-extras.cmake
+[128.437s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/ament_cmake_export_dependencies-extras.cmake
+[128.437s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/ament_cmake_export_include_directories-extras.cmake
+[128.437s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/ament_cmake_export_libraries-extras.cmake
+[128.438s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/ament_cmake_export_targets-extras.cmake
+[128.438s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[128.438s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[128.439s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/nlink_parserConfig.cmake
+[128.439s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/cmake/nlink_parserConfig-version.cmake
+[128.439s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/nlink_parser/package.xml
+[128.440s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/libserial.so
+[128.441s] -- Up-to-date: /home/safmc/safmc_hawkbyte/install/nlink_parser/include
+[128.441s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/serial
+[128.441s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/serial/impl
+[128.441s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/serial/impl/win.h
+[128.441s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/serial/impl/unix.h
+[128.442s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/serial/v8stdint.h
+[128.442s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/include/serial/serial.h
+[128.442s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/lib/serial/serial_example
+[128.443s] -- Set non-toolchain portion of runtime path of "/home/safmc/safmc_hawkbyte/install/nlink_parser/lib/serial/serial_example" to ""
+[128.443s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/ament_index/resource_index/package_run_dependencies/serial
+[128.443s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/ament_index/resource_index/parent_prefix_path/serial
+[128.444s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/environment/ament_prefix_path.sh
+[128.444s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/environment/ament_prefix_path.dsv
+[128.444s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/environment/path.sh
+[128.445s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/environment/path.dsv
+[128.445s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/local_setup.bash
+[128.445s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/local_setup.sh
+[128.446s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/local_setup.zsh
+[128.446s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/local_setup.dsv
+[128.446s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/package.dsv
+[128.446s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/ament_index/resource_index/packages/serial
+[128.447s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/cmake/serialExport.cmake
+[128.447s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/cmake/serialExport-noconfig.cmake
+[128.447s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/cmake/ament_cmake_export_targets-extras.cmake
+[128.448s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/cmake/serialConfig.cmake
+[128.448s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/cmake/serialConfig-version.cmake
+[128.448s] -- Installing: /home/safmc/safmc_hawkbyte/install/nlink_parser/share/serial/package.xml
+[128.453s] Invoked command in '/home/safmc/safmc_hawkbyte/build/nlink_parser' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/safmc/safmc_hawkbyte/build/nlink_parser

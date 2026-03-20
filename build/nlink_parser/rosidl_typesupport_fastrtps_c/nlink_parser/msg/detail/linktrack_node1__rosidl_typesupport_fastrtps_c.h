@@ -1,0 +1,65 @@
+// generated from rosidl_typesupport_fastrtps_c/resource/idl__rosidl_typesupport_fastrtps_c.h.em
+// with input from nlink_parser:msg/LinktrackNode1.idl
+// generated code does not contain a copyright notice
+#ifndef NLINK_PARSER__MSG__DETAIL__LINKTRACK_NODE1__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_
+#define NLINK_PARSER__MSG__DETAIL__LINKTRACK_NODE1__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_
+
+
+#include <stddef.h>
+#include "rosidl_runtime_c/message_type_support_struct.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "nlink_parser/msg/rosidl_typesupport_fastrtps_c__visibility_control.h"
+#include "nlink_parser/msg/detail/linktrack_node1__struct.h"
+#include "fastcdr/Cdr.h"
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_nlink_parser
+bool cdr_serialize_nlink_parser__msg__LinktrackNode1(
+  const nlink_parser__msg__LinktrackNode1 * ros_message,
+  eprosima::fastcdr::Cdr & cdr);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_nlink_parser
+bool cdr_deserialize_nlink_parser__msg__LinktrackNode1(
+  eprosima::fastcdr::Cdr &,
+  nlink_parser__msg__LinktrackNode1 * ros_message);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_nlink_parser
+size_t get_serialized_size_nlink_parser__msg__LinktrackNode1(
+  const void * untyped_ros_message,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_nlink_parser
+size_t max_serialized_size_nlink_parser__msg__LinktrackNode1(
+  bool & full_bounded,
+  bool & is_plain,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_nlink_parser
+bool cdr_serialize_key_nlink_parser__msg__LinktrackNode1(
+  const nlink_parser__msg__LinktrackNode1 * ros_message,
+  eprosima::fastcdr::Cdr & cdr);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_nlink_parser
+size_t get_serialized_size_key_nlink_parser__msg__LinktrackNode1(
+  const void * untyped_ros_message,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_nlink_parser
+size_t max_serialized_size_key_nlink_parser__msg__LinktrackNode1(
+  bool & full_bounded,
+  bool & is_plain,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_nlink_parser
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, nlink_parser, msg, LinktrackNode1)();
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif  // NLINK_PARSER__MSG__DETAIL__LINKTRACK_NODE1__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_

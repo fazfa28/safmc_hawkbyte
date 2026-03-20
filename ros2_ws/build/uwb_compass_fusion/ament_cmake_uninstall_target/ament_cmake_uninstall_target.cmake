@@ -2,7 +2,7 @@
 # ament_cmake_core/cmake/uninstall_target/ament_cmake_uninstall_target.cmake.in
 
 function(ament_cmake_uninstall_target_remove_empty_directories path)
-  set(install_space "/home/safmc/drone2/ros2_ws/install/uwb_compass_fusion")
+  set(install_space "/home/safmc/safmc_hawkbyte/ros2_ws/install/uwb_compass_fusion")
   if(install_space STREQUAL "")
     message(FATAL_ERROR "The CMAKE_INSTALL_PREFIX variable must not be empty")
   endif()
@@ -29,7 +29,7 @@ function(ament_cmake_uninstall_target_remove_empty_directories path)
 endfunction()
 
 # uninstall files installed using the standard install() function
-set(install_manifest "/home/safmc/drone2/ros2_ws/build/uwb_compass_fusion/install_manifest.txt")
+set(install_manifest "/home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion/install_manifest.txt")
 if(NOT EXISTS "${install_manifest}")
   message(FATAL_ERROR "Cannot find install manifest: ${install_manifest}")
 endif()
@@ -55,3 +55,6 @@ endforeach()
 message(STATUS "Execute custom uninstall script")
 
 # begin of custom uninstall code
+
+# uninstall files installed using the symlink install functions
+include("/home/safmc/safmc_hawkbyte/ros2_ws/build/uwb_compass_fusion/ament_cmake_symlink_install/ament_cmake_symlink_install_uninstall_script.cmake")

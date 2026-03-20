@@ -1,0 +1,19 @@
+// generated from rosidl_generator_c/resource/idl__type_support.c.em
+// with input from nlink_parser:msg/LinktrackNode6.idl
+// generated code does not contain a copyright notice
+
+#include <string.h>
+
+#include "nlink_parser/msg/detail/linktrack_node6__functions.h"
+#include "nlink_parser/msg/detail/linktrack_node6__struct.h"
+#include "nlink_parser/msg/detail/linktrack_node6__type_support.h"
+#include "rosidl_typesupport_interface/macros.h"
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+#ifdef __cplusplus
+}
+#endif
